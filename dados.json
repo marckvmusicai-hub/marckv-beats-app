@@ -1,6 +1,6 @@
 {
  "app": "Marckv Beats",
- "generatedAt": "2026-12-19T08:22:07-03:00",
+ "generatedAt": "2026-12-19T08:24:14-03:00",
  "source": "Versão pública enxuta dos dados do app Marckv Beats",
  "tabs": {
   "inicio": {
@@ -1653,7 +1653,7 @@
       "accent": "#8fae5a",
       "releaseAt": null,
       "releaseLabel": "Cancelada · 17/12/2026",
-      "rnStatus": "Aguardando",
+      "rnStatus": "Cancelado",
       "ytTitle": "Rap do Joel e Ellie | Marckv Beats - O QUE RESTOU DE NÓS (The Last of Us)",
       "hashtags": "#thelastofus #tlou #joel #ellie #rapgeek #musicageek #rapdegames #nerdcore",
       "youtubeUrl": null,
@@ -1884,244 +1884,226 @@
   "videos": {
    "label": "Vídeos e Capas",
    "data": {
-    "songs": [
+    "changes": [
      {
-      "id": 1,
-      "slug": "makoto",
-      "character": "Makoto",
-      "songTitle": "Arqueiro Sem Limite",
-      "work": "Tsukimichi",
-      "fullTitle": "Rap do Makoto | Marckv Beats - ARQUEIRO SEM LIMITE (Tsukimichi)",
-      "status": "publicado",
-      "releaseDate": "2026-12-13",
-      "releaseTime": null,
-      "powerColor": "#eab308",
-      "youtubeUrl": "https://youtu.be/YoyC3GITzbc",
-      "sortOrder": 1
+      "id": 44,
+      "title": "Shadow — música atualizada",
+      "occurredAt": "2026-12-19"
      },
      {
-      "id": 2,
-      "slug": "kirito",
-      "character": "Kirito",
-      "songTitle": "Espadachim Negro",
-      "work": "Sword Art Online",
-      "fullTitle": "Rap do Kirito | Marckv Beats - ESPADACHIM NEGRO (Sword Art Online)",
-      "status": "publicado",
-      "releaseDate": "2026-12-15",
-      "releaseTime": "19:00",
-      "powerColor": "#22d3ee",
-      "youtubeUrl": "https://www.youtube.com/watch?v=Ce2qqfTFCMo",
-      "sortOrder": 2
+      "id": 43,
+      "title": "Miles Morales — status atualizado pra em produção",
+      "occurredAt": "2026-12-18"
      },
      {
-      "id": 3,
-      "slug": "doutor-destino",
-      "character": "Doutor Destino",
-      "songTitle": "Trono de Ferro",
-      "work": "Marvel",
-      "fullTitle": "Rap do Doutor Destino | Marckv Beats - TRONO DE FERRO (Marvel)",
-      "status": "agendado",
-      "releaseDate": "2026-12-19",
-      "releaseTime": "11:00",
-      "powerColor": "#22c55e",
-      "youtubeUrl": null,
-      "sortOrder": 3
+      "id": 42,
+      "title": "Shadow — status atualizado pra agendado",
+      "occurredAt": "2026-12-18"
      },
      {
-      "id": 4,
-      "slug": "shadow",
-      "character": "Shadow",
-      "songTitle": "I Am Atomic",
-      "work": "The Eminence in Shadow",
-      "fullTitle": "Rap do Shadow | Marckv Beats - I AM ATOMIC (The Eminence in Shadow)",
-      "status": "agendado",
-      "releaseDate": "2026-12-22",
-      "releaseTime": "19:00",
-      "powerColor": "#a855f7",
-      "youtubeUrl": null,
-      "sortOrder": 4
+      "id": 41,
+      "title": "Miles Morales — status atualizado pra em produção",
+      "occurredAt": "2026-12-18"
      },
      {
-      "id": 5,
-      "slug": "miles-morales",
-      "character": "Miles Morales",
-      "songTitle": "Salto de Fé",
-      "work": "Aranhaverso",
-      "fullTitle": "Rap do Miles Morales | Marckv Beats - SALTO DE FÉ (Aranhaverso)",
-      "status": "em_producao",
-      "releaseDate": "2026-12-26",
-      "releaseTime": "11:00",
-      "powerColor": "#ef4444",
-      "youtubeUrl": null,
-      "sortOrder": 5
+      "id": 40,
+      "title": "Doutor Destino — status atualizado pra agendado",
+      "occurredAt": "2026-12-18"
      },
      {
-      "id": 6,
-      "slug": "jiraiya",
-      "character": "Jiraiya",
-      "songTitle": "O Último Sorriso",
-      "work": "Naruto",
-      "fullTitle": "Rap do Jiraiya | Marckv Beats - O ÚLTIMO SORRISO (Naruto)",
-      "status": "em_producao",
-      "releaseDate": "2027-01-20",
-      "releaseTime": "19:00",
-      "powerColor": "#c93b2e",
-      "youtubeUrl": null,
-      "sortOrder": 6
+      "id": 39,
+      "title": "Shadow — status atualizado pra agendado",
+      "occurredAt": "2026-12-18"
      },
      {
-      "id": 7,
-      "slug": "ace",
-      "character": "Portgas D. Ace",
-      "songTitle": "Fogo Eterno",
-      "work": "One Piece",
-      "fullTitle": "Rap do Ace | Marckv Beats - FOGO ETERNO (One Piece)",
-      "status": "em_producao",
-      "releaseDate": "2027-01-05",
-      "releaseTime": "19:00",
-      "powerColor": "#f07d18",
-      "youtubeUrl": null,
-      "sortOrder": 7
+      "id": 38,
+      "title": "Jiraiya — status atualizado pra em produção",
+      "occurredAt": "2026-12-18"
      },
      {
-      "id": 8,
-      "slug": "brook",
-      "character": "Brook",
-      "songTitle": "A Canção do Fantasma",
-      "work": "One Piece",
-      "fullTitle": "Rap do Brook | Marckv Beats - A CANÇÃO DO FANTASMA (One Piece)",
-      "status": "em_producao",
-      "releaseDate": "2027-01-12",
-      "releaseTime": "19:00",
-      "powerColor": "#4fa8c9",
-      "youtubeUrl": null,
-      "sortOrder": 8
+      "id": 37,
+      "title": "Brook — status atualizado pra em produção",
+      "occurredAt": "2026-12-18"
      },
      {
-      "id": 9,
-      "slug": "joel-e-ellie",
-      "character": "Joel e Ellie",
-      "songTitle": "O Que Restou de Nós",
-      "work": "The Last of Us",
-      "fullTitle": "Rap do Joel e Ellie | Marckv Beats - O QUE RESTOU DE NÓS (The Last of Us)",
-      "status": "cancelado",
-      "releaseDate": null,
-      "releaseTime": null,
-      "powerColor": "#84cc16",
-      "youtubeUrl": null,
-      "sortOrder": 9
+      "id": 36,
+      "title": "Portgas D. Ace — status atualizado pra em produção",
+      "occurredAt": "2026-12-18"
      },
      {
-      "id": 10,
-      "slug": "beru",
-      "character": "Beru",
-      "songTitle": "Formiga Rainha",
-      "work": "Solo Leveling",
-      "fullTitle": "Rap do Beru | Marckv Beats - FORMIGA RAINHA (Solo Leveling)",
-      "status": "adiado",
-      "releaseDate": null,
-      "releaseTime": null,
-      "powerColor": "#1faa59",
-      "youtubeUrl": null,
-      "sortOrder": 10
+      "id": 35,
+      "title": "Shadow — status atualizado pra agendado",
+      "occurredAt": "2026-12-18"
      },
      {
-      "id": 11,
-      "slug": "igris",
-      "character": "Igris",
-      "songTitle": "Cavaleiro Vermelho",
-      "work": "Solo Leveling",
-      "fullTitle": "Rap do Igris | Marckv Beats - CAVALEIRO VERMELHO (Solo Leveling)",
-      "status": "adiado",
-      "releaseDate": null,
-      "releaseTime": null,
-      "powerColor": "#dc2626",
-      "youtubeUrl": null,
-      "sortOrder": 11
+      "id": 34,
+      "title": "Shadow — status atualizado pra agendado",
+      "occurredAt": "2026-12-18"
      },
      {
-      "id": 12,
-      "slug": "sung-jinwoo",
-      "character": "Sung Jinwoo",
-      "songTitle": "Monarca das Sombras",
-      "work": "Solo Leveling",
-      "fullTitle": "Rap do Sung Jinwoo | Marckv Beats - MONARCA DAS SOMBRAS (Solo Leveling)",
-      "status": "adiado",
-      "releaseDate": null,
-      "releaseTime": null,
-      "powerColor": "#7c3aed",
-      "youtubeUrl": null,
-      "sortOrder": 12
+      "id": 33,
+      "title": "Shadow — status atualizado pra agendado",
+      "occurredAt": "2026-12-18"
      },
      {
-      "id": 13,
-      "slug": "cha-hae-in",
-      "character": "Cha Hae-In",
-      "songTitle": "Lâmina de Luz",
-      "work": "Solo Leveling",
-      "fullTitle": "Rap do Cha Hae-In | Marckv Beats - LÂMINA DE LUZ (Solo Leveling)",
-      "status": "adiado",
-      "releaseDate": null,
-      "releaseTime": null,
-      "powerColor": "#f5c542",
-      "youtubeUrl": null,
-      "sortOrder": 13
+      "id": 32,
+      "title": "Miles Morales — status atualizado pra em produção",
+      "occurredAt": "2026-12-18"
      },
      {
-      "id": 14,
-      "slug": "billy-1797519363701",
-      "character": "Billy",
-      "songTitle": "Magia Azul do Herdeiro",
-      "work": "VisionQuest",
-      "fullTitle": "Rap do Billy | Marckv Beats - MAGIA AZUL DO HERDEIRO (VisionQuest)",
-      "status": "em_producao",
-      "releaseDate": "2026-12-29",
-      "releaseTime": "19:00",
-      "powerColor": "azul",
-      "youtubeUrl": null,
-      "sortOrder": 140
+      "id": 31,
+      "title": "Shadow — status atualizado pra agendado",
+      "occurredAt": "2026-12-18"
      },
      {
-      "id": 15,
-      "slug": "godzilla-1797519363789",
-      "character": "Godzilla",
-      "songTitle": "Sopro Azul do Rei Colossal",
-      "work": "Godzilla e Kong: Supernova",
-      "fullTitle": "Rap do Godzilla | Marckv Beats - SOPRO AZUL DO REI COLOSSAL (Godzilla e Kong: Supernova)",
-      "status": "em_producao",
-      "releaseDate": "2027-01-22",
-      "releaseTime": "19:00",
-      "powerColor": "azul",
-      "youtubeUrl": null,
-      "sortOrder": 150
+      "id": 30,
+      "title": "Shorts único do refrão — I Am Atomic (v2) — novo vídeo cadastrado",
+      "occurredAt": "2026-12-18"
      },
      {
-      "id": 16,
-      "slug": "satoru-gojo-1797519363876",
-      "character": "Satoru Gojo",
-      "songTitle": "Olhos do Infinito",
-      "work": "Jujutsu Kaisen",
-      "fullTitle": "Rap do Satoru Gojo | Marckv Beats - OLHOS DO INFINITO (Jujutsu Kaisen)",
-      "status": "em_producao",
-      "releaseDate": "2027-01-17",
-      "releaseTime": "19:00",
-      "powerColor": "roxo",
-      "youtubeUrl": null,
-      "sortOrder": 160
+      "id": 29,
+      "title": "Shorts 3 do Shadow — vídeo removido",
+      "occurredAt": "2026-12-18"
+     },
+     {
+      "id": 28,
+      "title": "Shorts 1 do Shadow — vídeo removido",
+      "occurredAt": "2026-12-18"
+     },
+     {
+      "id": 27,
+      "title": "Shadow — status atualizado pra agendado",
+      "occurredAt": "2026-12-18"
+     },
+     {
+      "id": 26,
+      "title": "Shorts 2 do Shadow — vídeo removido",
+      "occurredAt": "2026-12-18"
+     },
+     {
+      "id": 25,
+      "title": "Shadow — status atualizado pra em produção",
+      "occurredAt": "2026-12-18"
+     },
+     {
+      "id": 24,
+      "title": "Jiraiya — status atualizado pra em produção",
+      "occurredAt": "2026-12-17"
+     },
+     {
+      "id": 23,
+      "title": "Billy — status atualizado pra em produção",
+      "occurredAt": "2026-12-17"
+     },
+     {
+      "id": 22,
+      "title": "Batman — nova música cadastrada",
+      "occurredAt": "2026-12-17"
+     },
+     {
+      "id": 21,
+      "title": "Satoru Gojo — nova música cadastrada",
+      "occurredAt": "2026-12-17"
+     },
+     {
+      "id": 20,
+      "title": "Godzilla — nova música cadastrada",
+      "occurredAt": "2026-12-17"
+     },
+     {
+      "id": 19,
+      "title": "Billy — nova música cadastrada",
+      "occurredAt": "2026-12-17"
+     },
+     {
+      "id": 18,
+      "title": "AMVs de Jiraiya, Ace e Brook produzidos — aguardando novo áudio",
+      "occurredAt": "2026-12-17"
      },
      {
       "id": 17,
-      "slug": "batman-1797519363972",
-      "character": "Batman",
-      "songTitle": "Cavaleiro Sem Medo de Deuses",
-      "work": "Injustice 3",
-      "fullTitle": "Rap do Batman | Marckv Beats - CAVALEIRO SEM MEDO DE DEUSES (Injustice 3)",
-      "status": "em_producao",
-      "releaseDate": "2027-01-26",
-      "releaseTime": "19:00",
-      "powerColor": "preto",
-      "youtubeUrl": null,
-      "sortOrder": 170
+      "title": "Reels e Shorts — auditoria completa",
+      "occurredAt": "2026-12-17"
+     },
+     {
+      "id": 16,
+      "title": "Cha Hae-In — novo AMV cadastrado",
+      "occurredAt": "2026-12-17"
+     },
+     {
+      "id": 15,
+      "title": "Sung Jinwoo — novo AMV cadastrado",
+      "occurredAt": "2026-12-17"
+     },
+     {
+      "id": 14,
+      "title": "Igris — novo AMV cadastrado",
+      "occurredAt": "2026-12-17"
+     },
+     {
+      "id": 13,
+      "title": "Beru — novo AMV cadastrado",
+      "occurredAt": "2026-12-17"
+     },
+     {
+      "id": 12,
+      "title": "“O Que Restou de Nós” (Joel e Ellie) CANCELADO definitivamente",
+      "occurredAt": "2026-12-17"
+     },
+     {
+      "id": 11,
+      "title": "Brook — novo AMV cadastrado",
+      "occurredAt": "2026-12-16"
+     },
+     {
+      "id": 10,
+      "title": "Ace (Portgas D. Ace) — novo AMV cadastrado",
+      "occurredAt": "2026-12-16"
+     },
+     {
+      "id": 9,
+      "title": "Jiraiya — novo AMV cadastrado",
+      "occurredAt": "2026-12-16"
+     },
+     {
+      "id": 8,
+      "title": "Shadow — AMV aprovado com a fala original",
+      "occurredAt": "2026-12-16"
+     },
+     {
+      "id": 7,
+      "title": "“O Que Restou de Nós” (Joel e Ellie) ADIADO sem data",
+      "occurredAt": "2026-12-16"
+     },
+     {
+      "id": 6,
+      "title": "Novo dia no canal: quinta 19h série/jogos",
+      "occurredAt": "2026-12-16"
+     },
+     {
+      "id": 5,
+      "title": "Joel e Ellie — letra final, violão sem piano",
+      "occurredAt": "2026-12-16"
+     },
+     {
+      "id": 4,
+      "title": "Identidade nova: marca MB tech sem seta",
+      "occurredAt": "2026-12-16"
+     },
+     {
+      "id": 3,
+      "title": "Shadow — AMV refeito com a textura antiga",
+      "occurredAt": "2026-12-15"
+     },
+     {
+      "id": 2,
+      "title": "Doutor Destino — AMV v3 aprovado",
+      "occurredAt": "2026-12-15"
+     },
+     {
+      "id": 1,
+      "title": "Ordem de lançamento invertida: Doom × Miles",
+      "occurredAt": "2026-12-15"
      }
     ],
     "shorts": [
@@ -2409,226 +2391,249 @@
       "title": "Shorts único do refrão — I Am Atomic (v2)",
       "platform": null,
       "url": "",
-      "whenLabel": "Lançamento ter 22/12 · 19h",
+      "whenLabel": "Lançamento ter 22/12 · 11h",
       "views": 0,
       "status": "planned"
      }
     ],
-    "changes": [
+    "songs": [
      {
-      "id": 43,
-      "title": "Miles Morales — status atualizado pra em produção",
-      "occurredAt": "2026-12-18"
-     },
-     {
-      "id": 42,
-      "title": "Shadow — status atualizado pra agendado",
-      "occurredAt": "2026-12-18"
-     },
-     {
-      "id": 41,
-      "title": "Miles Morales — status atualizado pra em produção",
-      "occurredAt": "2026-12-18"
-     },
-     {
-      "id": 40,
-      "title": "Doutor Destino — status atualizado pra agendado",
-      "occurredAt": "2026-12-18"
-     },
-     {
-      "id": 39,
-      "title": "Shadow — status atualizado pra agendado",
-      "occurredAt": "2026-12-18"
-     },
-     {
-      "id": 38,
-      "title": "Jiraiya — status atualizado pra em produção",
-      "occurredAt": "2026-12-18"
-     },
-     {
-      "id": 37,
-      "title": "Brook — status atualizado pra em produção",
-      "occurredAt": "2026-12-18"
-     },
-     {
-      "id": 36,
-      "title": "Portgas D. Ace — status atualizado pra em produção",
-      "occurredAt": "2026-12-18"
-     },
-     {
-      "id": 35,
-      "title": "Shadow — status atualizado pra agendado",
-      "occurredAt": "2026-12-18"
-     },
-     {
-      "id": 34,
-      "title": "Shadow — status atualizado pra agendado",
-      "occurredAt": "2026-12-18"
-     },
-     {
-      "id": 33,
-      "title": "Shadow — status atualizado pra agendado",
-      "occurredAt": "2026-12-18"
-     },
-     {
-      "id": 32,
-      "title": "Miles Morales — status atualizado pra em produção",
-      "occurredAt": "2026-12-18"
-     },
-     {
-      "id": 31,
-      "title": "Shadow — status atualizado pra agendado",
-      "occurredAt": "2026-12-18"
-     },
-     {
-      "id": 30,
-      "title": "Shorts único do refrão — I Am Atomic (v2) — novo vídeo cadastrado",
-      "occurredAt": "2026-12-18"
-     },
-     {
-      "id": 29,
-      "title": "Shorts 3 do Shadow — vídeo removido",
-      "occurredAt": "2026-12-18"
-     },
-     {
-      "id": 28,
-      "title": "Shorts 1 do Shadow — vídeo removido",
-      "occurredAt": "2026-12-18"
-     },
-     {
-      "id": 27,
-      "title": "Shadow — status atualizado pra agendado",
-      "occurredAt": "2026-12-18"
-     },
-     {
-      "id": 26,
-      "title": "Shorts 2 do Shadow — vídeo removido",
-      "occurredAt": "2026-12-18"
-     },
-     {
-      "id": 25,
-      "title": "Shadow — status atualizado pra em produção",
-      "occurredAt": "2026-12-18"
-     },
-     {
-      "id": 24,
-      "title": "Jiraiya — status atualizado pra em produção",
-      "occurredAt": "2026-12-17"
-     },
-     {
-      "id": 23,
-      "title": "Billy — status atualizado pra em produção",
-      "occurredAt": "2026-12-17"
-     },
-     {
-      "id": 22,
-      "title": "Batman — nova música cadastrada",
-      "occurredAt": "2026-12-17"
-     },
-     {
-      "id": 21,
-      "title": "Satoru Gojo — nova música cadastrada",
-      "occurredAt": "2026-12-17"
-     },
-     {
-      "id": 20,
-      "title": "Godzilla — nova música cadastrada",
-      "occurredAt": "2026-12-17"
-     },
-     {
-      "id": 19,
-      "title": "Billy — nova música cadastrada",
-      "occurredAt": "2026-12-17"
-     },
-     {
-      "id": 18,
-      "title": "AMVs de Jiraiya, Ace e Brook produzidos — aguardando novo áudio",
-      "occurredAt": "2026-12-17"
-     },
-     {
-      "id": 17,
-      "title": "Reels e Shorts — auditoria completa",
-      "occurredAt": "2026-12-17"
-     },
-     {
-      "id": 16,
-      "title": "Cha Hae-In — novo AMV cadastrado",
-      "occurredAt": "2026-12-17"
-     },
-     {
-      "id": 15,
-      "title": "Sung Jinwoo — novo AMV cadastrado",
-      "occurredAt": "2026-12-17"
-     },
-     {
-      "id": 14,
-      "title": "Igris — novo AMV cadastrado",
-      "occurredAt": "2026-12-17"
-     },
-     {
-      "id": 13,
-      "title": "Beru — novo AMV cadastrado",
-      "occurredAt": "2026-12-17"
-     },
-     {
-      "id": 12,
-      "title": "“O Que Restou de Nós” (Joel e Ellie) CANCELADO definitivamente",
-      "occurredAt": "2026-12-17"
-     },
-     {
-      "id": 11,
-      "title": "Brook — novo AMV cadastrado",
-      "occurredAt": "2026-12-16"
-     },
-     {
-      "id": 10,
-      "title": "Ace (Portgas D. Ace) — novo AMV cadastrado",
-      "occurredAt": "2026-12-16"
-     },
-     {
-      "id": 9,
-      "title": "Jiraiya — novo AMV cadastrado",
-      "occurredAt": "2026-12-16"
-     },
-     {
-      "id": 8,
-      "title": "Shadow — AMV aprovado com a fala original",
-      "occurredAt": "2026-12-16"
-     },
-     {
-      "id": 7,
-      "title": "“O Que Restou de Nós” (Joel e Ellie) ADIADO sem data",
-      "occurredAt": "2026-12-16"
-     },
-     {
-      "id": 6,
-      "title": "Novo dia no canal: quinta 19h série/jogos",
-      "occurredAt": "2026-12-16"
-     },
-     {
-      "id": 5,
-      "title": "Joel e Ellie — letra final, violão sem piano",
-      "occurredAt": "2026-12-16"
-     },
-     {
-      "id": 4,
-      "title": "Identidade nova: marca MB tech sem seta",
-      "occurredAt": "2026-12-16"
-     },
-     {
-      "id": 3,
-      "title": "Shadow — AMV refeito com a textura antiga",
-      "occurredAt": "2026-12-15"
+      "id": 1,
+      "slug": "makoto",
+      "character": "Makoto",
+      "songTitle": "Arqueiro Sem Limite",
+      "work": "Tsukimichi",
+      "fullTitle": "Rap do Makoto | Marckv Beats - ARQUEIRO SEM LIMITE (Tsukimichi)",
+      "status": "publicado",
+      "releaseDate": "2026-12-13",
+      "releaseTime": null,
+      "powerColor": "#eab308",
+      "youtubeUrl": "https://youtu.be/YoyC3GITzbc",
+      "sortOrder": 1
      },
      {
       "id": 2,
-      "title": "Doutor Destino — AMV v3 aprovado",
-      "occurredAt": "2026-12-15"
+      "slug": "kirito",
+      "character": "Kirito",
+      "songTitle": "Espadachim Negro",
+      "work": "Sword Art Online",
+      "fullTitle": "Rap do Kirito | Marckv Beats - ESPADACHIM NEGRO (Sword Art Online)",
+      "status": "publicado",
+      "releaseDate": "2026-12-15",
+      "releaseTime": "19:00",
+      "powerColor": "#22d3ee",
+      "youtubeUrl": "https://www.youtube.com/watch?v=Ce2qqfTFCMo",
+      "sortOrder": 2
      },
      {
-      "id": 1,
-      "title": "Ordem de lançamento invertida: Doom × Miles",
-      "occurredAt": "2026-12-15"
+      "id": 3,
+      "slug": "doutor-destino",
+      "character": "Doutor Destino",
+      "songTitle": "Trono de Ferro",
+      "work": "Marvel",
+      "fullTitle": "Rap do Doutor Destino | Marckv Beats - TRONO DE FERRO (Marvel)",
+      "status": "agendado",
+      "releaseDate": "2026-12-19",
+      "releaseTime": "11:00",
+      "powerColor": "#22c55e",
+      "youtubeUrl": null,
+      "sortOrder": 3
+     },
+     {
+      "id": 4,
+      "slug": "shadow",
+      "character": "Shadow",
+      "songTitle": "I Am Atomic",
+      "work": "The Eminence in Shadow",
+      "fullTitle": "Rap do Shadow | Marckv Beats - I AM ATOMIC (The Eminence in Shadow)",
+      "status": "agendado",
+      "releaseDate": "2026-12-22",
+      "releaseTime": "11:00",
+      "powerColor": "#a855f7",
+      "youtubeUrl": null,
+      "sortOrder": 4
+     },
+     {
+      "id": 5,
+      "slug": "miles-morales",
+      "character": "Miles Morales",
+      "songTitle": "Salto de Fé",
+      "work": "Aranhaverso",
+      "fullTitle": "Rap do Miles Morales | Marckv Beats - SALTO DE FÉ (Aranhaverso)",
+      "status": "em_producao",
+      "releaseDate": "2026-12-26",
+      "releaseTime": "11:00",
+      "powerColor": "#ef4444",
+      "youtubeUrl": null,
+      "sortOrder": 5
+     },
+     {
+      "id": 6,
+      "slug": "jiraiya",
+      "character": "Jiraiya",
+      "songTitle": "O Último Sorriso",
+      "work": "Naruto",
+      "fullTitle": "Rap do Jiraiya | Marckv Beats - O ÚLTIMO SORRISO (Naruto)",
+      "status": "em_producao",
+      "releaseDate": "2027-01-20",
+      "releaseTime": "19:00",
+      "powerColor": "#c93b2e",
+      "youtubeUrl": null,
+      "sortOrder": 6
+     },
+     {
+      "id": 7,
+      "slug": "ace",
+      "character": "Portgas D. Ace",
+      "songTitle": "Fogo Eterno",
+      "work": "One Piece",
+      "fullTitle": "Rap do Ace | Marckv Beats - FOGO ETERNO (One Piece)",
+      "status": "em_producao",
+      "releaseDate": "2027-01-05",
+      "releaseTime": "19:00",
+      "powerColor": "#f07d18",
+      "youtubeUrl": null,
+      "sortOrder": 7
+     },
+     {
+      "id": 8,
+      "slug": "brook",
+      "character": "Brook",
+      "songTitle": "A Canção do Fantasma",
+      "work": "One Piece",
+      "fullTitle": "Rap do Brook | Marckv Beats - A CANÇÃO DO FANTASMA (One Piece)",
+      "status": "em_producao",
+      "releaseDate": "2027-01-12",
+      "releaseTime": "19:00",
+      "powerColor": "#4fa8c9",
+      "youtubeUrl": null,
+      "sortOrder": 8
+     },
+     {
+      "id": 9,
+      "slug": "joel-e-ellie",
+      "character": "Joel e Ellie",
+      "songTitle": "O Que Restou de Nós",
+      "work": "The Last of Us",
+      "fullTitle": "Rap do Joel e Ellie | Marckv Beats - O QUE RESTOU DE NÓS (The Last of Us)",
+      "status": "cancelado",
+      "releaseDate": null,
+      "releaseTime": null,
+      "powerColor": "#84cc16",
+      "youtubeUrl": null,
+      "sortOrder": 9
+     },
+     {
+      "id": 10,
+      "slug": "beru",
+      "character": "Beru",
+      "songTitle": "Formiga Rainha",
+      "work": "Solo Leveling",
+      "fullTitle": "Rap do Beru | Marckv Beats - FORMIGA RAINHA (Solo Leveling)",
+      "status": "adiado",
+      "releaseDate": null,
+      "releaseTime": null,
+      "powerColor": "#1faa59",
+      "youtubeUrl": null,
+      "sortOrder": 10
+     },
+     {
+      "id": 11,
+      "slug": "igris",
+      "character": "Igris",
+      "songTitle": "Cavaleiro Vermelho",
+      "work": "Solo Leveling",
+      "fullTitle": "Rap do Igris | Marckv Beats - CAVALEIRO VERMELHO (Solo Leveling)",
+      "status": "adiado",
+      "releaseDate": null,
+      "releaseTime": null,
+      "powerColor": "#dc2626",
+      "youtubeUrl": null,
+      "sortOrder": 11
+     },
+     {
+      "id": 12,
+      "slug": "sung-jinwoo",
+      "character": "Sung Jinwoo",
+      "songTitle": "Monarca das Sombras",
+      "work": "Solo Leveling",
+      "fullTitle": "Rap do Sung Jinwoo | Marckv Beats - MONARCA DAS SOMBRAS (Solo Leveling)",
+      "status": "adiado",
+      "releaseDate": null,
+      "releaseTime": null,
+      "powerColor": "#7c3aed",
+      "youtubeUrl": null,
+      "sortOrder": 12
+     },
+     {
+      "id": 13,
+      "slug": "cha-hae-in",
+      "character": "Cha Hae-In",
+      "songTitle": "Lâmina de Luz",
+      "work": "Solo Leveling",
+      "fullTitle": "Rap do Cha Hae-In | Marckv Beats - LÂMINA DE LUZ (Solo Leveling)",
+      "status": "adiado",
+      "releaseDate": null,
+      "releaseTime": null,
+      "powerColor": "#f5c542",
+      "youtubeUrl": null,
+      "sortOrder": 13
+     },
+     {
+      "id": 14,
+      "slug": "billy-1797519363701",
+      "character": "Billy",
+      "songTitle": "Magia Azul do Herdeiro",
+      "work": "VisionQuest",
+      "fullTitle": "Rap do Billy | Marckv Beats - MAGIA AZUL DO HERDEIRO (VisionQuest)",
+      "status": "em_producao",
+      "releaseDate": "2026-12-29",
+      "releaseTime": "19:00",
+      "powerColor": "azul",
+      "youtubeUrl": null,
+      "sortOrder": 140
+     },
+     {
+      "id": 15,
+      "slug": "godzilla-1797519363789",
+      "character": "Godzilla",
+      "songTitle": "Sopro Azul do Rei Colossal",
+      "work": "Godzilla e Kong: Supernova",
+      "fullTitle": "Rap do Godzilla | Marckv Beats - SOPRO AZUL DO REI COLOSSAL (Godzilla e Kong: Supernova)",
+      "status": "em_producao",
+      "releaseDate": "2027-01-22",
+      "releaseTime": "19:00",
+      "powerColor": "azul",
+      "youtubeUrl": null,
+      "sortOrder": 150
+     },
+     {
+      "id": 16,
+      "slug": "satoru-gojo-1797519363876",
+      "character": "Satoru Gojo",
+      "songTitle": "Olhos do Infinito",
+      "work": "Jujutsu Kaisen",
+      "fullTitle": "Rap do Satoru Gojo | Marckv Beats - OLHOS DO INFINITO (Jujutsu Kaisen)",
+      "status": "em_producao",
+      "releaseDate": "2027-01-17",
+      "releaseTime": "19:00",
+      "powerColor": "roxo",
+      "youtubeUrl": null,
+      "sortOrder": 160
+     },
+     {
+      "id": 17,
+      "slug": "batman-1797519363972",
+      "character": "Batman",
+      "songTitle": "Cavaleiro Sem Medo de Deuses",
+      "work": "Injustice 3",
+      "fullTitle": "Rap do Batman | Marckv Beats - CAVALEIRO SEM MEDO DE DEUSES (Injustice 3)",
+      "status": "em_producao",
+      "releaseDate": "2027-01-26",
+      "releaseTime": "19:00",
+      "powerColor": "preto",
+      "youtubeUrl": null,
+      "sortOrder": 170
      }
     ]
    }
@@ -3335,7 +3340,7 @@
       "categoria": "anime",
       "status": "agendada",
       "veredito": "refazer",
-      "dataLancamento": "2026-12-29",
+      "dataLancamento": "2027-01-20",
       "media": 9,
       "voz": 9,
       "ritmo": 9,
