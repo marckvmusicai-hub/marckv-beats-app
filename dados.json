@@ -1,6 +1,6 @@
 {
  "app": "Marckv Beats",
- "generatedAt": "2026-12-20T02:14:54-03:00",
+ "generatedAt": "2026-12-20T14:56:55-03:00",
  "source": "Versão pública enxuta dos dados do app Marckv Beats",
  "tabs": {
   "inicio": {
@@ -637,7 +637,7 @@
       "character": "Batman",
       "title": "Cavaleiro Sem Medo de Deuses",
       "work": "Injustice 3",
-      "publishedAt": "2027-01-26",
+      "publishedAt": "",
       "stages": [
        {
         "done": true,
@@ -689,7 +689,7 @@
       "character": "Godzilla",
       "title": "Sopro Azul do Rei Colossal",
       "work": "Godzilla e Kong: Supernova",
-      "publishedAt": "2027-01-22",
+      "publishedAt": "",
       "stages": [
        {
         "done": true,
@@ -1076,9 +1076,9 @@
       "character": "Godzilla",
       "songTitle": "Sopro Azul do Rei Colossal",
       "work": "Supernova",
-      "status": "em_producao",
-      "releaseDate": "2027-01-22",
-      "releaseTime": "11:00",
+      "status": "adiado",
+      "releaseDate": null,
+      "releaseTime": null,
       "teaserDate": null,
       "teaserTime": null
      },
@@ -1088,9 +1088,9 @@
       "character": "Batman",
       "songTitle": "Cavaleiro Sem Medo de Deuses",
       "work": "Injustice 3",
-      "status": "em_producao",
-      "releaseDate": "2027-01-26",
-      "releaseTime": "11:00",
+      "status": "adiado",
+      "releaseDate": null,
+      "releaseTime": null,
       "teaserDate": null,
       "teaserTime": null
      },
@@ -2929,30 +2929,17 @@
       "updatedAt": "2026-12-20T04:32:50.270Z"
      },
      {
-      "id": 6,
-      "category": "filme",
-      "character": "Godzilla",
-      "title": "Sopro Azul do Rei Colossal",
-      "work": "Godzilla e Kong: Supernova (filme)",
-      "status": "em_producao",
-      "score": 10,
-      "releaseDate": "2027-01-22",
-      "version": null,
-      "powerColor": "#38bdf8",
-      "updatedAt": "2026-12-18T13:01:55.930Z"
-     },
-     {
       "id": 7,
       "category": "jogo",
       "character": "Batman",
       "title": "Cavaleiro Sem Medo de Deuses",
       "work": "Injustice 3 (jogo)",
-      "status": "em_producao",
+      "status": "adiado",
       "score": 10,
-      "releaseDate": "2027-01-26",
+      "releaseDate": null,
       "version": null,
       "powerColor": "#facc15",
-      "updatedAt": "2026-12-18T13:01:55.930Z"
+      "updatedAt": "2026-12-20T16:05:03.068Z"
      },
      {
       "id": 10,
@@ -2979,6 +2966,19 @@
       "version": null,
       "powerColor": "#fbbf24",
       "updatedAt": "2026-12-18T13:01:55.930Z"
+     },
+     {
+      "id": 6,
+      "category": "filme",
+      "character": "Godzilla",
+      "title": "Sopro Azul do Rei Colossal",
+      "work": "Godzilla e Kong: Supernova (filme)",
+      "status": "adiado",
+      "score": 10,
+      "releaseDate": null,
+      "version": null,
+      "powerColor": "#38bdf8",
+      "updatedAt": "2026-12-20T16:04:53.990Z"
      },
      {
       "id": 11,
