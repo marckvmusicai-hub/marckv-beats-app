@@ -1,6 +1,6 @@
 {
  "app": "Marckv Beats",
- "generatedAt": "2026-12-19T23:27:42-03:00",
+ "generatedAt": "2026-12-20T02:14:54-03:00",
  "source": "Versão pública enxuta dos dados do app Marckv Beats",
  "tabs": {
   "inicio": {
@@ -114,10 +114,10 @@
      {
       "id": 9,
       "category": "anime",
-      "character": "",
+      "character": "Doutor Destino",
       "title": "Trono de Ferro",
-      "work": "",
-      "publishedAt": "",
+      "work": "Vingadores: Doomsday",
+      "publishedAt": "2026-12-19",
       "stages": [
        {
         "done": true,
@@ -152,7 +152,7 @@
         "key": "upload"
        },
        {
-        "done": false,
+        "done": true,
         "key": "shorts_postado"
        },
        {
@@ -160,7 +160,7 @@
         "key": "routenote"
        }
       ],
-      "youtubeUrl": "",
+      "youtubeUrl": "https://www.youtube.com/watch?v=pfU5TOcj2fA",
       "shortsUrl": ""
      },
      {
@@ -260,7 +260,7 @@
         "key": "shorts_postado"
        },
        {
-        "done": false,
+        "done": true,
         "key": "routenote"
        }
       ],
@@ -980,7 +980,7 @@
       "character": "Doutor Destino",
       "songTitle": "Trono de Ferro",
       "work": "Vingadores: Doomsday",
-      "status": "agendado",
+      "status": "publicado",
       "releaseDate": "2026-12-19",
       "releaseTime": "11:00",
       "teaserDate": "2026-12-18",
@@ -1179,14 +1179,14 @@
       "character": "Doutor Destino",
       "title": "Trono de Ferro",
       "work": "Vingadores: Doomsday",
-      "status": "destaque",
+      "status": "lancada",
       "accent": "#3ddc68",
       "releaseAt": "2026-12-19T11:00:00-03:00",
       "releaseLabel": "Sábado · 19/12/2026 · 11h",
       "rnStatus": "In Review",
       "ytTitle": "Doutor Destino | Marckv Beats - TRONO DE FERRO (Vingadores Doomsday)",
       "hashtags": "#DoutorDestino #DoctorDoom #VingadoresDoomsday #AvengersDoomsday #TronoDeFerro #rapgeek #musicageek #marckvbeats",
-      "youtubeUrl": null,
+      "youtubeUrl": "https://www.youtube.com/watch?v=pfU5TOcj2fA",
       "checklist": [
        {
         "done": true,
@@ -1209,7 +1209,7 @@
         "label": "Post na Aba da Comunidade"
        },
        {
-        "done": false,
+        "done": true,
         "itemKey": "routenote",
         "label": "Envio na RouteNote"
        },
@@ -1230,7 +1230,7 @@
       "accent": "#a06bff",
       "releaseAt": "2026-12-22T11:00:00-03:00",
       "releaseLabel": "Terça · 22/12/2026 · 11h",
-      "rnStatus": "Áudio aprovado (9,5) — envio 22/12",
+      "rnStatus": "In Review",
       "ytTitle": "Shadow | Marckv Beats - I AM ATOMIC (The Eminence in Shadow)",
       "hashtags": "#Shadow #TheEminenceInShadow #isekairap #animerapbr #marckvbeats",
       "youtubeUrl": null,
@@ -1256,7 +1256,7 @@
         "label": "Post na Aba da Comunidade"
        },
        {
-        "done": false,
+        "done": true,
         "itemKey": "routenote",
         "label": "Envio na RouteNote"
        },
@@ -1644,53 +1644,6 @@
       ]
      },
      {
-      "id": 11,
-      "slug": "joel-ellie",
-      "character": "Joel e Ellie",
-      "title": "O Que Restou de Nós",
-      "work": "The Last of Us (jogo Parte I)",
-      "status": "cancelado",
-      "accent": "#8fae5a",
-      "releaseAt": null,
-      "releaseLabel": "Cancelada · 17/12/2026",
-      "rnStatus": "Cancelado",
-      "ytTitle": "Rap do Joel e Ellie | Marckv Beats - O QUE RESTOU DE NÓS (The Last of Us)",
-      "hashtags": "#thelastofus #tlou #joel #ellie #rapgeek #musicageek #rapdegames #nerdcore",
-      "youtubeUrl": null,
-      "checklist": [
-       {
-        "done": false,
-        "itemKey": "youtube",
-        "label": "Subir o vídeo no YouTube"
-       },
-       {
-        "done": false,
-        "itemKey": "teaser",
-        "label": "Postar o teaser de véspera"
-       },
-       {
-        "done": false,
-        "itemKey": "shorts",
-        "label": "Agendar/postar os 3 Shorts"
-       },
-       {
-        "done": false,
-        "itemKey": "comunidade",
-        "label": "Post na Aba da Comunidade"
-       },
-       {
-        "done": false,
-        "itemKey": "routenote",
-        "label": "Envio na RouteNote"
-       },
-       {
-        "done": false,
-        "itemKey": "comentario",
-        "label": "Fixar o comentário no vídeo"
-       }
-      ]
-     },
-     {
       "id": 12,
       "slug": "makoto",
       "character": "Makoto",
@@ -1701,7 +1654,7 @@
       "releaseAt": null,
       "releaseLabel": "Lançada · 13/12/2026",
       "rnStatus": "Em revisão",
-      "ytTitle": "Rap do Makoto | Marckv Beats - ARQUEIRO SEM LIMITE (Tsukimichi)",
+      "ytTitle": "Makoto | Marckv Beats - ARQUEIRO SEM LIMITE (Tsukimichi)",
       "hashtags": "#Makoto #Tsukimichi #MakotoMisumi #isekairap #animerapbr #rapgeek #musicageek #marckvbeats",
       "youtubeUrl": "https://youtu.be/YoyC3GITzbc",
       "checklist": [
@@ -1748,7 +1701,7 @@
       "releaseAt": null,
       "releaseLabel": "Lançada · 15/12/2026",
       "rnStatus": "Em revisão",
-      "ytTitle": "Rap do Kirito | Marckv Beats - ESPADACHIM NEGRO (Sword Art Online)",
+      "ytTitle": "Kirito | Marckv Beats - ESPADACHIM NEGRO (Sword Art Online)",
       "hashtags": "#Kirito #SwordArtOnline #SAO #EspadachimNegro #rapgeek #animerap #musicageek #marckvbeats",
       "youtubeUrl": "https://www.youtube.com/watch?v=Ce2qqfTFCMo",
       "checklist": [
@@ -1885,6 +1838,76 @@
    "label": "Vídeos e Capas",
    "data": {
     "changes": [
+     {
+      "id": 58,
+      "title": "Cha Hae-In — observações atualizadas",
+      "occurredAt": "2026-12-20"
+     },
+     {
+      "id": 57,
+      "title": "Sung Jinwoo — observações atualizadas",
+      "occurredAt": "2026-12-20"
+     },
+     {
+      "id": 56,
+      "title": "Igris — observações atualizadas",
+      "occurredAt": "2026-12-20"
+     },
+     {
+      "id": 55,
+      "title": "Beru — observações atualizadas",
+      "occurredAt": "2026-12-20"
+     },
+     {
+      "id": 54,
+      "title": "Billy — observações atualizadas",
+      "occurredAt": "2026-12-20"
+     },
+     {
+      "id": 53,
+      "title": "Satoru Gojo — música atualizada",
+      "occurredAt": "2026-12-20"
+     },
+     {
+      "id": 52,
+      "title": "Batman — música atualizada",
+      "occurredAt": "2026-12-20"
+     },
+     {
+      "id": 51,
+      "title": "Godzilla — música atualizada",
+      "occurredAt": "2026-12-20"
+     },
+     {
+      "id": 50,
+      "title": "Jiraiya — observações atualizadas",
+      "occurredAt": "2026-12-20"
+     },
+     {
+      "id": 49,
+      "title": "Portgas D. Ace — observações atualizadas",
+      "occurredAt": "2026-12-20"
+     },
+     {
+      "id": 48,
+      "title": "Brook — observações atualizadas",
+      "occurredAt": "2026-12-20"
+     },
+     {
+      "id": 47,
+      "title": "Miles Morales — observações atualizadas",
+      "occurredAt": "2026-12-20"
+     },
+     {
+      "id": 46,
+      "title": "Shadow — observações atualizadas",
+      "occurredAt": "2026-12-20"
+     },
+     {
+      "id": 45,
+      "title": "Doutor Destino — status atualizado pra publicado",
+      "occurredAt": "2026-12-20"
+     },
      {
       "id": 44,
       "title": "Shadow — música atualizada",
@@ -2431,12 +2454,12 @@
       "character": "Doutor Destino",
       "songTitle": "Trono de Ferro",
       "work": "Marvel",
-      "fullTitle": "Rap do Doutor Destino | Marckv Beats - TRONO DE FERRO (Marvel)",
-      "status": "agendado",
+      "fullTitle": "Doutor Destino | Marckv Beats - TRONO DE FERRO (Vingadores Doomsday)",
+      "status": "publicado",
       "releaseDate": "2026-12-19",
       "releaseTime": "11:00",
       "powerColor": "#22c55e",
-      "youtubeUrl": null,
+      "youtubeUrl": "https://www.youtube.com/watch?v=pfU5TOcj2fA",
       "sortOrder": 3
      },
      {
@@ -2476,7 +2499,7 @@
       "fullTitle": "Rap do Jiraiya | Marckv Beats - O ÚLTIMO SORRISO (Naruto)",
       "status": "em_producao",
       "releaseDate": "2027-01-20",
-      "releaseTime": "19:00",
+      "releaseTime": "11:00",
       "powerColor": "#c93b2e",
       "youtubeUrl": null,
       "sortOrder": 6
@@ -2490,7 +2513,7 @@
       "fullTitle": "Rap do Ace | Marckv Beats - FOGO ETERNO (One Piece)",
       "status": "em_producao",
       "releaseDate": "2027-01-05",
-      "releaseTime": "19:00",
+      "releaseTime": "11:00",
       "powerColor": "#f07d18",
       "youtubeUrl": null,
       "sortOrder": 7
@@ -2504,24 +2527,10 @@
       "fullTitle": "Rap do Brook | Marckv Beats - A CANÇÃO DO FANTASMA (One Piece)",
       "status": "em_producao",
       "releaseDate": "2027-01-12",
-      "releaseTime": "19:00",
+      "releaseTime": "11:00",
       "powerColor": "#4fa8c9",
       "youtubeUrl": null,
       "sortOrder": 8
-     },
-     {
-      "id": 9,
-      "slug": "joel-e-ellie",
-      "character": "Joel e Ellie",
-      "songTitle": "O Que Restou de Nós",
-      "work": "The Last of Us",
-      "fullTitle": "Rap do Joel e Ellie | Marckv Beats - O QUE RESTOU DE NÓS (The Last of Us)",
-      "status": "cancelado",
-      "releaseDate": null,
-      "releaseTime": null,
-      "powerColor": "#84cc16",
-      "youtubeUrl": null,
-      "sortOrder": 9
      },
      {
       "id": 10,
@@ -2602,7 +2611,7 @@
       "fullTitle": "Rap do Godzilla | Marckv Beats - SOPRO AZUL DO REI COLOSSAL (Godzilla e Kong: Supernova)",
       "status": "em_producao",
       "releaseDate": "2027-01-22",
-      "releaseTime": "19:00",
+      "releaseTime": "11:00",
       "powerColor": "azul",
       "youtubeUrl": null,
       "sortOrder": 150
@@ -2616,7 +2625,7 @@
       "fullTitle": "Rap do Satoru Gojo | Marckv Beats - OLHOS DO INFINITO (Jujutsu Kaisen)",
       "status": "em_producao",
       "releaseDate": "2027-01-17",
-      "releaseTime": "19:00",
+      "releaseTime": "11:00",
       "powerColor": "roxo",
       "youtubeUrl": null,
       "sortOrder": 160
@@ -2630,7 +2639,7 @@
       "fullTitle": "Rap do Batman | Marckv Beats - CAVALEIRO SEM MEDO DE DEUSES (Injustice 3)",
       "status": "em_producao",
       "releaseDate": "2027-01-26",
-      "releaseTime": "19:00",
+      "releaseTime": "11:00",
       "powerColor": "preto",
       "youtubeUrl": null,
       "sortOrder": 170
@@ -2698,7 +2707,7 @@
       "songTitle": "Trono de Ferro",
       "work": "Vingadores: Doomsday (MCU)",
       "category": "filme",
-      "status": "gerada",
+      "status": "publicada",
       "launchDate": "2026-12-19",
       "sortOrder": 6
      },
@@ -2821,12 +2830,12 @@
       "character": "Doutor Destino",
       "title": "Trono de Ferro",
       "work": "Vingadores: Doomsday",
-      "status": "agendada",
+      "status": "lancada",
       "score": null,
       "releaseDate": "2026-12-19",
       "version": null,
       "powerColor": "",
-      "updatedAt": "2026-12-18T13:01:55.935Z"
+      "updatedAt": "2026-12-20T03:34:35.576Z"
      },
      {
       "id": 17,
@@ -2839,7 +2848,7 @@
       "releaseDate": "2026-12-22",
       "version": "v2",
       "powerColor": "#a855f7",
-      "updatedAt": "2026-12-18T13:01:55.935Z"
+      "updatedAt": "2026-12-20T03:34:41.418Z"
      },
      {
       "id": 18,
@@ -2852,7 +2861,7 @@
       "releaseDate": "2026-12-26",
       "version": "v2",
       "powerColor": "",
-      "updatedAt": "2026-12-18T13:01:55.939Z"
+      "updatedAt": "2026-12-20T03:34:49.700Z"
      },
      {
       "id": 5,
@@ -2917,7 +2926,7 @@
       "releaseDate": "2027-01-20",
       "version": "v2",
       "powerColor": "#c93b2e",
-      "updatedAt": "2026-12-18T13:01:55.872Z"
+      "updatedAt": "2026-12-20T04:32:50.270Z"
      },
      {
       "id": 6,
@@ -2995,7 +3004,7 @@
       "releaseDate": null,
       "version": "v2",
       "powerColor": "",
-      "updatedAt": "2026-12-18T13:01:55.934Z"
+      "updatedAt": "2026-12-20T03:35:12.362Z"
      },
      {
       "id": 13,
@@ -3008,7 +3017,7 @@
       "releaseDate": null,
       "version": "v2",
       "powerColor": "",
-      "updatedAt": "2026-12-18T13:01:55.931Z"
+      "updatedAt": "2026-12-20T03:35:04.759Z"
      },
      {
       "id": 8,
@@ -3073,7 +3082,7 @@
       "status": "em_revisao",
       "releaseDate": "2026-12-22",
       "releaseLabel": "",
-      "releaseTime": "19:00",
+      "releaseTime": "11:00",
       "sentAt": "18/12/2026",
       "stores": "Spotify, Apple Music, YouTube Music, TIDAL, Deezer, Claro Música, SoundCloud",
       "sortOrder": 3
@@ -3097,7 +3106,7 @@
       "status": "aguardando",
       "releaseDate": "2027-01-20",
       "releaseLabel": "",
-      "releaseTime": "19:00",
+      "releaseTime": "11:00",
       "sentAt": "",
       "stores": "Spotify, Apple Music, YouTube Music, TIDAL, Deezer, Claro Música",
       "sortOrder": 5
@@ -3109,7 +3118,7 @@
       "status": "aguardando",
       "releaseDate": "2027-01-05",
       "releaseLabel": "",
-      "releaseTime": "19:00",
+      "releaseTime": "11:00",
       "sentAt": "",
       "stores": "Spotify, Apple Music, YouTube Music, TIDAL, Deezer, Claro Música",
       "sortOrder": 7
@@ -3121,7 +3130,7 @@
       "status": "aguardando",
       "releaseDate": "2027-01-12",
       "releaseLabel": "",
-      "releaseTime": "19:00",
+      "releaseTime": "11:00",
       "sentAt": "",
       "stores": "Spotify, Apple Music, YouTube Music, TIDAL, Deezer, Claro Música",
       "sortOrder": 8
@@ -3144,6 +3153,18 @@
       "isReusable": false,
       "createdAt": "2026-12-16T20:13:02.884Z",
       "updatedAt": "2026-12-17T03:38:39.614Z"
+     },
+     {
+      "id": 5,
+      "type": "pos_lancamento",
+      "music": "Doutor Destino — Trono de Ferro",
+      "text": "👑 TRONO DE FERRO NO AR!\nObrigado a todo mundo que assistiu, curtiu e comentou o rap do Doutor Destino. ⚔️💚\nQuem ainda não viu: https://www.youtube.com/watch?v=pfU5TOcj2fA\nTerça, 11h, é o Shadow — I AM ATOMIC. Pode anotar: o próximo pode ser o seu favorito. 🔥",
+      "pollOptions": [],
+      "scheduledDate": "2026-12-20",
+      "status": "postado",
+      "isReusable": false,
+      "createdAt": "2026-12-20T03:09:52.145Z",
+      "updatedAt": "2026-12-20T03:25:31.275Z"
      },
      {
       "id": 2,
@@ -3231,7 +3252,7 @@
       "tituloSugerido": "Cavaleiro Sem Medo de Deuses",
       "obra": "Injustice 3",
       "categoria": "jogo",
-      "status": "ideia",
+      "status": "em_producao",
       "corPoder": "preto"
      },
      {
@@ -3407,7 +3428,7 @@
       "titulo": "Trono de Ferro",
       "obra": "Vingadores: Doomsday",
       "categoria": "filme",
-      "status": "agendada",
+      "status": "lancada",
       "veredito": "aprovada",
       "dataLancamento": "2026-12-19",
       "media": 8.63,
@@ -8735,6 +8756,171 @@
        "capturedAt": "2026-12-20T02:04:07.914Z",
        "source": "instagram-cli insights-media-list 22:58",
        "spaceSlug": "marckv-beats"
+      },
+      {
+       "id": 502,
+       "platform": "Instagram",
+       "metricKey": "curtidas",
+       "metricLabel": "Curtidas",
+       "value": 35,
+       "account": "@marckvbeats",
+       "capturedAt": "2026-12-20T02:29:34.536Z",
+       "source": "instagram-cli insights 23:28",
+       "spaceSlug": "marckv-beats"
+      },
+      {
+       "id": 503,
+       "platform": "Instagram",
+       "metricKey": "visualizacoes",
+       "metricLabel": "Visualizações",
+       "value": 617,
+       "account": "@marckvbeats",
+       "capturedAt": "2026-12-20T02:29:34.536Z",
+       "source": "instagram-cli insights 23:28",
+       "spaceSlug": "marckv-beats"
+      },
+      {
+       "id": 504,
+       "platform": "Instagram",
+       "metricKey": "seguidores",
+       "metricLabel": "Seguidores",
+       "value": 6,
+       "account": "@marckvbeats",
+       "capturedAt": "2026-12-20T02:59:17.770Z",
+       "source": "instagram-cli profile 23:57",
+       "spaceSlug": "marckv-beats"
+      },
+      {
+       "id": 505,
+       "platform": "Instagram",
+       "metricKey": "visualizacoes",
+       "metricLabel": "Visualizações",
+       "value": 636,
+       "account": "@marckvbeats",
+       "capturedAt": "2026-12-20T02:59:17.770Z",
+       "source": "instagram-cli insights-media-list 23:57",
+       "spaceSlug": "marckv-beats"
+      },
+      {
+       "id": 506,
+       "platform": "YouTube",
+       "metricKey": "inscritos",
+       "metricLabel": "Inscritos",
+       "value": 9,
+       "account": "@marckvbeats",
+       "capturedAt": "2026-12-20T03:29:01.881Z",
+       "source": "pagina publica do canal (browser.open) 00:27",
+       "spaceSlug": "marckv-beats"
+      },
+      {
+       "id": 507,
+       "platform": "YouTube",
+       "metricKey": "curtidas",
+       "metricLabel": "Curtidas",
+       "value": 56,
+       "account": "@marckvbeats",
+       "capturedAt": "2026-12-20T03:29:01.881Z",
+       "source": "soma publicacoes conferidas 00:27",
+       "spaceSlug": "marckv-beats"
+      },
+      {
+       "id": 508,
+       "platform": "YouTube",
+       "metricKey": "visualizacoes",
+       "metricLabel": "Visualizações",
+       "value": 4061,
+       "account": "@marckvbeats",
+       "capturedAt": "2026-12-20T03:29:01.881Z",
+       "source": "soma publicacoes conferidas 00:27",
+       "spaceSlug": "marckv-beats"
+      },
+      {
+       "id": 509,
+       "platform": "Instagram",
+       "metricKey": "visualizacoes",
+       "metricLabel": "Visualizações",
+       "value": 657,
+       "account": "@marckvbeats",
+       "capturedAt": "2026-12-20T03:29:01.881Z",
+       "source": "conector Instagram insights-media-list 00:28",
+       "spaceSlug": "marckv-beats"
+      },
+      {
+       "id": 510,
+       "platform": "Instagram",
+       "metricKey": "curtidas",
+       "metricLabel": "Curtidas",
+       "value": 36,
+       "account": "@marckvbeats",
+       "capturedAt": "2026-12-20T03:59:11.320Z",
+       "source": "instagram-cli insights-media-list 2026-12-20 00:58",
+       "spaceSlug": "marckv-beats"
+      },
+      {
+       "id": 511,
+       "platform": "Instagram",
+       "metricKey": "visualizacoes",
+       "metricLabel": "Visualizações",
+       "value": 676,
+       "account": "@marckvbeats",
+       "capturedAt": "2026-12-20T03:59:11.320Z",
+       "source": "instagram-cli insights-media-list 2026-12-20 00:58",
+       "spaceSlug": "marckv-beats"
+      },
+      {
+       "id": 512,
+       "platform": "Instagram",
+       "metricKey": "seguidores",
+       "metricLabel": "Seguidores",
+       "value": 6,
+       "account": "@marckvbeats",
+       "capturedAt": "2026-12-20T04:29:02.461Z",
+       "source": "instagram-cli insights-media-list/profile 01:27",
+       "spaceSlug": "marckv-beats"
+      },
+      {
+       "id": 513,
+       "platform": "Instagram",
+       "metricKey": "curtidas",
+       "metricLabel": "Curtidas",
+       "value": 37,
+       "account": "@marckvbeats",
+       "capturedAt": "2026-12-20T04:29:02.461Z",
+       "source": "instagram-cli insights-media-list/profile 01:27",
+       "spaceSlug": "marckv-beats"
+      },
+      {
+       "id": 514,
+       "platform": "Instagram",
+       "metricKey": "visualizacoes",
+       "metricLabel": "Visualizações",
+       "value": 691,
+       "account": "@marckvbeats",
+       "capturedAt": "2026-12-20T04:29:02.461Z",
+       "source": "instagram-cli insights-media-list/profile 01:27",
+       "spaceSlug": "marckv-beats"
+      },
+      {
+       "id": 515,
+       "platform": "Instagram",
+       "metricKey": "curtidas",
+       "metricLabel": "Curtidas",
+       "value": 38,
+       "account": "@marckvbeats",
+       "capturedAt": "2026-12-20T04:58:57.655Z",
+       "source": "instagram-cli insights-media-list 2026-12-20 01:58",
+       "spaceSlug": "marckv-beats"
+      },
+      {
+       "id": 516,
+       "platform": "Instagram",
+       "metricKey": "visualizacoes",
+       "metricLabel": "Visualizações",
+       "value": 708,
+       "account": "@marckvbeats",
+       "capturedAt": "2026-12-20T04:58:57.655Z",
+       "source": "instagram-cli insights-media-list 2026-12-20 01:58",
+       "spaceSlug": "marckv-beats"
       }
      ]
     },
@@ -8743,7 +8929,7 @@
       {
        "platform": "YouTube",
        "type": "Shorts",
-       "title": "Doutor Destino | Trono de Ferro",
+       "title": "DOUTOR DESTINO | TRONO DE FERRO",
        "url": "https://www.youtube.com/shorts/ocd9BtcUoxg",
        "views": 1359,
        "likes": 15,
@@ -8752,7 +8938,7 @@
       {
        "platform": "YouTube",
        "type": "Shorts",
-       "title": "Kirito | Espadachim Negro",
+       "title": "Rap do Kirito | Espadachim Negro, Pode Anotar #Shorts",
        "url": "https://www.youtube.com/shorts/Cgg7PAKlrWE",
        "views": 1215,
        "likes": 17,
@@ -8761,7 +8947,7 @@
       {
        "platform": "YouTube",
        "type": "Shorts",
-       "title": "Makoto | De Rejeitado a Imperador",
+       "title": "MAKOTO MISUMI | DE REJEITADO A IMPERADOR",
        "url": "https://www.youtube.com/shorts/ehRazqiSofU",
        "views": 1156,
        "likes": 16,
@@ -8770,11 +8956,20 @@
       {
        "platform": "TikTok",
        "type": "Vídeo",
-       "title": "Kirito | Espadachim Negro (teaser HOJE)",
+       "title": "HOJE 19H KIRITO | ESPADACHIM NEGRO (teaser)",
        "url": "https://www.tiktok.com/@marckvbeats/video/7719474745120394517",
        "views": 435,
        "likes": 27,
        "comments": 3
+      },
+      {
+       "platform": "Instagram",
+       "type": "Reel",
+       "title": "SAIU! DOUTOR DESTINO | TRONO DE FERRO (MV completo)",
+       "url": "https://www.instagram.com/reel/DhI9APEOTGC/",
+       "views": 282,
+       "likes": 8,
+       "comments": 0
       },
       {
        "platform": "TikTok",
@@ -8788,7 +8983,7 @@
       {
        "platform": "Facebook",
        "type": "Reel",
-       "title": "Doutor Destino | Trono de Ferro (teaser)",
+       "title": "AMANHA 11H - DOUTOR DESTINO | TRONO DE FERRO (reel teaser)",
        "url": "https://facebook.com/reel/1527694849259860/",
        "views": 238,
        "likes": 0,
@@ -8797,25 +8992,16 @@
       {
        "platform": "YouTube",
        "type": "Shorts",
-       "title": "Makoto | De Rejeitado a Imperador #Shorts",
+       "title": "Rap do Makoto | De Rejeitado a Imperador #Shorts",
        "url": "https://www.youtube.com/shorts/LA31gQS3dNo",
        "views": 202,
        "likes": 3,
        "comments": 0
       },
       {
-       "platform": "Instagram",
-       "type": "Reel",
-       "title": "Doutor Destino | Trono de Ferro (MV completo)",
-       "url": "https://www.instagram.com/reel/DhI9APEOTGC/",
-       "views": 170,
-       "likes": 3,
-       "comments": 0
-      },
-      {
        "platform": "TikTok",
        "type": "Vídeo",
-       "title": "Doutor Destino | Trono de Ferro (teaser)",
+       "title": "O MUNDO VAI AJOELHAR - Doutor Destino TRONO DE FERRO (teaser)",
        "url": "https://www.tiktok.com/@marckvbeats/video/7720643814989368582",
        "views": 151,
        "likes": 8,
@@ -8824,7 +9010,7 @@
       {
        "platform": "Instagram",
        "type": "Reel",
-       "title": "Kirito | Espadachim Negro (teaser HOJE)",
+       "title": "HOJE 19H KIRITO | ESPADACHIM NEGRO (teaser)",
        "url": "https://www.instagram.com/reel/Dg9zvv2pkSf/",
        "views": 139,
        "likes": 8,
@@ -8833,7 +9019,7 @@
       {
        "platform": "TikTok",
        "type": "Vídeo",
-       "title": "Doutor Destino | Trono de Ferro (MV completo)",
+       "title": "SAIU! DOUTOR DESTINO | TRONO DE FERRO (MV completo)",
        "url": "https://www.tiktok.com/@marckvbeats/video/7721030978642201857",
        "views": 131,
        "likes": 11,
@@ -8842,7 +9028,7 @@
       {
        "platform": "Instagram",
        "type": "Reel",
-       "title": "Makoto | De Rejeitado a Imperador",
+       "title": "Makoto | DE REJEITADO A IMPERADOR",
        "url": "https://www.instagram.com/reel/Dg6Go66zqqZ/",
        "views": 125,
        "likes": 14,
@@ -8851,7 +9037,7 @@
       {
        "platform": "TikTok",
        "type": "Vídeo",
-       "title": "Kirito | Espadachim Negro (teaser AMANHÃ)",
+       "title": "AMANHÃ 19H KIRITO | ESPADACHIM NEGRO (teaser)",
        "url": "https://www.tiktok.com/@marckvbeats/video/7719297350644010260",
        "views": 123,
        "likes": 3,
@@ -8860,7 +9046,7 @@
       {
        "platform": "Instagram",
        "type": "Reel",
-       "title": "Kirito | Espadachim Negro (teaser AMANHÃ)",
+       "title": "AMANHÃ 19H KIRITO | ESPADACHIM NEGRO (teaser)",
        "url": "https://www.instagram.com/reel/Dg8kjiJJBx6/",
        "views": 115,
        "likes": 6,
@@ -8869,7 +9055,7 @@
       {
        "platform": "YouTube",
        "type": "Vídeo",
-       "title": "Makoto | Arqueiro Sem Limite",
+       "title": "Rap do Makoto | ARQUEIRO SEM LIMITE",
        "url": "https://youtu.be/YoyC3GITzbc",
        "views": 74,
        "likes": 3,
@@ -8878,7 +9064,7 @@
       {
        "platform": "Instagram",
        "type": "Reel",
-       "title": "Doutor Destino | Trono de Ferro (teaser)",
+       "title": "O MUNDO VAI AJOELHAR - Doutor Destino TRONO DE FERRO (teaser)",
        "url": "https://www.instagram.com/reel/DhF6ij1z6Nu/",
        "views": 47,
        "likes": 2,
@@ -8887,7 +9073,7 @@
       {
        "platform": "YouTube",
        "type": "Vídeo",
-       "title": "Kirito | Espadachim Negro",
+       "title": "Rap do Kirito | ESPADACHIM NEGRO",
        "url": "https://www.youtube.com/watch?v=Ce2qqfTFCMo",
        "views": 35,
        "likes": 0,
@@ -8905,16 +9091,16 @@
       {
        "platform": "YouTube",
        "type": "Vídeo",
-       "title": "Doutor Destino | Trono de Ferro",
+       "title": "Doutor Destino | TRONO DE FERRO",
        "url": "https://www.youtube.com/watch?v=pfU5TOcj2fA",
-       "views": 17,
+       "views": 20,
        "likes": 2,
        "comments": 0
       },
       {
        "platform": "Facebook",
        "type": "Post",
-       "title": "Doutor Destino | Trono de Ferro (foto AMANHÃ)",
+       "title": "AMANHA 11H - DOUTOR DESTINO | TRONO DE FERRO (foto)",
        "url": "https://facebook.com/61597807255248/posts/pfbid0Lt4GMG35RHQ2ijH1CWEV3DVHiQcJ3gNjJLAau6qS7f6jNZ8Rny258V8BboRnxGNYl/",
        "views": 14,
        "likes": 0,
@@ -8923,14 +9109,14 @@
       {
        "platform": "Facebook",
        "type": "Reel",
-       "title": "Doutor Destino | Trono de Ferro (MV completo)",
+       "title": "SAIU! DOUTOR DESTINO | TRONO DE FERRO (MV completo - reel)",
        "url": "https://facebook.com/reel/3095243154145449/",
        "views": 3,
        "likes": 0,
        "comments": 0
       }
      ],
-     "updatedAt": "2026-12-20T02:04:27.234Z"
+     "updatedAt": "2026-12-20T04:59:18.136Z"
     }
    }
   }
