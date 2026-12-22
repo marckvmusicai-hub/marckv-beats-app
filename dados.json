@@ -1,6 +1,6 @@
 {
  "app": "Marckv Beats",
- "generatedAt": "2026-12-22T12:24:37-03:00",
+ "generatedAt": "2026-12-22T18:57:50-03:00",
  "source": "Versão pública enxuta dos dados do app Marckv Beats",
  "tabs": {
   "inicio": {
@@ -224,47 +224,47 @@
       "publishedAt": "2026-12-22",
       "stages": [
        {
-        "done": true,
-        "key": "letra"
+        "key": "letra",
+        "done": true
        },
        {
-        "done": true,
-        "key": "audio"
+        "key": "audio",
+        "done": true
        },
        {
-        "done": true,
-        "key": "direitos"
+        "key": "direitos",
+        "done": true
        },
        {
-        "done": true,
-        "key": "capa"
+        "key": "capa",
+        "done": true
        },
        {
-        "done": true,
-        "key": "lyric"
+        "key": "lyric",
+        "done": true
        },
        {
-        "done": true,
-        "key": "shorts_pronto"
+        "key": "shorts_pronto",
+        "done": true
        },
        {
-        "done": true,
-        "key": "pacote"
+        "key": "pacote",
+        "done": true
        },
        {
-        "done": false,
-        "key": "upload"
+        "key": "upload",
+        "done": true
        },
        {
-        "done": false,
-        "key": "shorts_postado"
+        "key": "shorts_postado",
+        "done": true
        },
        {
-        "done": true,
-        "key": "routenote"
+        "key": "routenote",
+        "done": true
        }
       ],
-      "youtubeUrl": "",
+      "youtubeUrl": "https://youtube.com/watch?v=bsbPkp193WY",
       "shortsUrl": ""
      },
      {
@@ -273,7 +273,7 @@
       "character": "Jiraiya",
       "title": "O Último Sorriso",
       "work": "Naruto",
-      "publishedAt": "2027-01-20",
+      "publishedAt": "2027-02-07",
       "stages": [
        {
         "done": true,
@@ -325,7 +325,7 @@
       "character": "Ace (Portgas D. Ace)",
       "title": "Fogo Eterno",
       "work": "One Piece",
-      "publishedAt": "2027-01-05",
+      "publishedAt": "2027-01-12",
       "stages": [
        {
         "done": true,
@@ -377,7 +377,7 @@
       "character": "Brook",
       "title": "A Canção do Fantasma",
       "work": "One Piece",
-      "publishedAt": "2027-01-12",
+      "publishedAt": "2027-01-31",
       "stages": [
        {
         "done": true,
@@ -533,7 +533,7 @@
       "character": "Satoru Gojo",
       "title": "Olhos do Infinito",
       "work": "Jujutsu Kaisen",
-      "publishedAt": "2027-01-17",
+      "publishedAt": "2027-04-04",
       "stages": [
        {
         "done": true,
@@ -942,6 +942,630 @@
       ],
       "youtubeUrl": "",
       "shortsUrl": ""
+     },
+     {
+      "id": 20,
+      "category": "anime",
+      "character": "Sabo",
+      "title": "Imperador das Chamas",
+      "work": "One Piece",
+      "publishedAt": "2027-01-24",
+      "stages": [
+       {
+        "key": "letra",
+        "done": false
+       },
+       {
+        "key": "audio",
+        "done": false
+       },
+       {
+        "key": "direitos",
+        "done": false
+       },
+       {
+        "key": "capa",
+        "done": false
+       },
+       {
+        "key": "lyric",
+        "done": false
+       },
+       {
+        "key": "shorts_pronto",
+        "done": false
+       },
+       {
+        "key": "pacote",
+        "done": false
+       },
+       {
+        "key": "upload",
+        "done": false
+       },
+       {
+        "key": "shorts_postado",
+        "done": false
+       },
+       {
+        "key": "routenote",
+        "done": false
+       }
+      ],
+      "youtubeUrl": "",
+      "shortsUrl": ""
+     },
+     {
+      "id": 21,
+      "category": "anime",
+      "character": "Monkey D. Luffy",
+      "title": "A definir (letra pendente)",
+      "work": "One Piece",
+      "publishedAt": "2027-01-05",
+      "stages": [
+       {
+        "key": "letra",
+        "done": false
+       },
+       {
+        "key": "audio",
+        "done": false
+       },
+       {
+        "key": "direitos",
+        "done": false
+       },
+       {
+        "key": "capa",
+        "done": false
+       },
+       {
+        "key": "lyric",
+        "done": false
+       },
+       {
+        "key": "shorts_pronto",
+        "done": false
+       },
+       {
+        "key": "pacote",
+        "done": false
+       },
+       {
+        "key": "upload",
+        "done": false
+       },
+       {
+        "key": "shorts_postado",
+        "done": false
+       },
+       {
+        "key": "routenote",
+        "done": false
+       }
+      ],
+      "youtubeUrl": "",
+      "shortsUrl": ""
+     },
+     {
+      "id": 22,
+      "category": "anime",
+      "character": "Naruto Uzumaki",
+      "title": "A definir (letra pendente)",
+      "work": "Naruto Shippuden",
+      "publishedAt": "2027-02-14",
+      "stages": [
+       {
+        "key": "letra",
+        "done": false
+       },
+       {
+        "key": "audio",
+        "done": false
+       },
+       {
+        "key": "direitos",
+        "done": false
+       },
+       {
+        "key": "capa",
+        "done": false
+       },
+       {
+        "key": "lyric",
+        "done": false
+       },
+       {
+        "key": "shorts_pronto",
+        "done": false
+       },
+       {
+        "key": "pacote",
+        "done": false
+       },
+       {
+        "key": "upload",
+        "done": false
+       },
+       {
+        "key": "shorts_postado",
+        "done": false
+       },
+       {
+        "key": "routenote",
+        "done": false
+       }
+      ],
+      "youtubeUrl": "",
+      "shortsUrl": ""
+     },
+     {
+      "id": 23,
+      "category": "anime",
+      "character": "Naruto Uzumaki (Modo Bárion)",
+      "title": "A definir (letra pendente)",
+      "work": "Boruto",
+      "publishedAt": "2027-03-28",
+      "stages": [
+       {
+        "key": "letra",
+        "done": false
+       },
+       {
+        "key": "audio",
+        "done": false
+       },
+       {
+        "key": "direitos",
+        "done": false
+       },
+       {
+        "key": "capa",
+        "done": false
+       },
+       {
+        "key": "lyric",
+        "done": false
+       },
+       {
+        "key": "shorts_pronto",
+        "done": false
+       },
+       {
+        "key": "pacote",
+        "done": false
+       },
+       {
+        "key": "upload",
+        "done": false
+       },
+       {
+        "key": "shorts_postado",
+        "done": false
+       },
+       {
+        "key": "routenote",
+        "done": false
+       }
+      ],
+      "youtubeUrl": "",
+      "shortsUrl": ""
+     },
+     {
+      "id": 24,
+      "category": "anime",
+      "character": "Sasuke Uchiha",
+      "title": "A definir (letra pendente)",
+      "work": "Naruto Shippuden",
+      "publishedAt": "2027-02-28",
+      "stages": [
+       {
+        "key": "letra",
+        "done": false
+       },
+       {
+        "key": "audio",
+        "done": false
+       },
+       {
+        "key": "direitos",
+        "done": false
+       },
+       {
+        "key": "capa",
+        "done": false
+       },
+       {
+        "key": "lyric",
+        "done": false
+       },
+       {
+        "key": "shorts_pronto",
+        "done": false
+       },
+       {
+        "key": "pacote",
+        "done": false
+       },
+       {
+        "key": "upload",
+        "done": false
+       },
+       {
+        "key": "shorts_postado",
+        "done": false
+       },
+       {
+        "key": "routenote",
+        "done": false
+       }
+      ],
+      "youtubeUrl": "",
+      "shortsUrl": ""
+     },
+     {
+      "id": 25,
+      "category": "anime",
+      "character": "Tsunade",
+      "title": "A definir (letra pendente)",
+      "work": "Naruto Shippuden",
+      "publishedAt": "2027-03-07",
+      "stages": [
+       {
+        "key": "letra",
+        "done": false
+       },
+       {
+        "key": "audio",
+        "done": false
+       },
+       {
+        "key": "direitos",
+        "done": false
+       },
+       {
+        "key": "capa",
+        "done": false
+       },
+       {
+        "key": "lyric",
+        "done": false
+       },
+       {
+        "key": "shorts_pronto",
+        "done": false
+       },
+       {
+        "key": "pacote",
+        "done": false
+       },
+       {
+        "key": "upload",
+        "done": false
+       },
+       {
+        "key": "shorts_postado",
+        "done": false
+       },
+       {
+        "key": "routenote",
+        "done": false
+       }
+      ],
+      "youtubeUrl": "",
+      "shortsUrl": ""
+     },
+     {
+      "id": 26,
+      "category": "anime",
+      "character": "Sakura Haruno",
+      "title": "A definir (letra pendente)",
+      "work": "Naruto Shippuden",
+      "publishedAt": "2027-03-14",
+      "stages": [
+       {
+        "key": "letra",
+        "done": false
+       },
+       {
+        "key": "audio",
+        "done": false
+       },
+       {
+        "key": "direitos",
+        "done": false
+       },
+       {
+        "key": "capa",
+        "done": false
+       },
+       {
+        "key": "lyric",
+        "done": false
+       },
+       {
+        "key": "shorts_pronto",
+        "done": false
+       },
+       {
+        "key": "pacote",
+        "done": false
+       },
+       {
+        "key": "upload",
+        "done": false
+       },
+       {
+        "key": "shorts_postado",
+        "done": false
+       },
+       {
+        "key": "routenote",
+        "done": false
+       }
+      ],
+      "youtubeUrl": "",
+      "shortsUrl": ""
+     },
+     {
+      "id": 27,
+      "category": "anime",
+      "character": "Naruto e Kurama",
+      "title": "A definir (letra pendente)",
+      "work": "Naruto Shippuden",
+      "publishedAt": "2027-03-21",
+      "stages": [
+       {
+        "key": "letra",
+        "done": false
+       },
+       {
+        "key": "audio",
+        "done": false
+       },
+       {
+        "key": "direitos",
+        "done": false
+       },
+       {
+        "key": "capa",
+        "done": false
+       },
+       {
+        "key": "lyric",
+        "done": false
+       },
+       {
+        "key": "shorts_pronto",
+        "done": false
+       },
+       {
+        "key": "pacote",
+        "done": false
+       },
+       {
+        "key": "upload",
+        "done": false
+       },
+       {
+        "key": "shorts_postado",
+        "done": false
+       },
+       {
+        "key": "routenote",
+        "done": false
+       }
+      ],
+      "youtubeUrl": "",
+      "shortsUrl": ""
+     },
+     {
+      "id": 28,
+      "category": "anime",
+      "character": "Orochimaru",
+      "title": "A definir (letra pendente)",
+      "work": "Naruto Shippuden",
+      "publishedAt": "2027-02-21",
+      "stages": [
+       {
+        "key": "letra",
+        "done": false
+       },
+       {
+        "key": "audio",
+        "done": false
+       },
+       {
+        "key": "direitos",
+        "done": false
+       },
+       {
+        "key": "capa",
+        "done": false
+       },
+       {
+        "key": "lyric",
+        "done": false
+       },
+       {
+        "key": "shorts_pronto",
+        "done": false
+       },
+       {
+        "key": "pacote",
+        "done": false
+       },
+       {
+        "key": "upload",
+        "done": false
+       },
+       {
+        "key": "shorts_postado",
+        "done": false
+       },
+       {
+        "key": "routenote",
+        "done": false
+       }
+      ],
+      "youtubeUrl": "",
+      "shortsUrl": ""
+     },
+     {
+      "id": 29,
+      "category": "anime",
+      "character": "Ryomen Sukuna",
+      "title": "Rei das Maldições",
+      "work": "Jujutsu Kaisen",
+      "publishedAt": "2027-04-11",
+      "stages": [
+       {
+        "key": "letra",
+        "done": false
+       },
+       {
+        "key": "audio",
+        "done": false
+       },
+       {
+        "key": "direitos",
+        "done": false
+       },
+       {
+        "key": "capa",
+        "done": false
+       },
+       {
+        "key": "lyric",
+        "done": false
+       },
+       {
+        "key": "shorts_pronto",
+        "done": false
+       },
+       {
+        "key": "pacote",
+        "done": false
+       },
+       {
+        "key": "upload",
+        "done": false
+       },
+       {
+        "key": "shorts_postado",
+        "done": false
+       },
+       {
+        "key": "routenote",
+        "done": false
+       }
+      ],
+      "youtubeUrl": "",
+      "shortsUrl": ""
+     },
+     {
+      "id": 30,
+      "category": "anime",
+      "character": "Yuji Itadori",
+      "title": "Coração que Não Quebra",
+      "work": "Jujutsu Kaisen",
+      "publishedAt": "2027-04-18",
+      "stages": [
+       {
+        "key": "letra",
+        "done": false
+       },
+       {
+        "key": "audio",
+        "done": false
+       },
+       {
+        "key": "direitos",
+        "done": false
+       },
+       {
+        "key": "capa",
+        "done": false
+       },
+       {
+        "key": "lyric",
+        "done": false
+       },
+       {
+        "key": "shorts_pronto",
+        "done": false
+       },
+       {
+        "key": "pacote",
+        "done": false
+       },
+       {
+        "key": "upload",
+        "done": false
+       },
+       {
+        "key": "shorts_postado",
+        "done": false
+       },
+       {
+        "key": "routenote",
+        "done": false
+       }
+      ],
+      "youtubeUrl": "",
+      "shortsUrl": ""
+     },
+     {
+      "id": 31,
+      "category": "anime",
+      "character": "Megumi Fushiguro",
+      "title": "A definir (letra pendente)",
+      "work": "Jujutsu Kaisen",
+      "publishedAt": "2027-04-25",
+      "stages": [
+       {
+        "key": "letra",
+        "done": false
+       },
+       {
+        "key": "audio",
+        "done": false
+       },
+       {
+        "key": "direitos",
+        "done": false
+       },
+       {
+        "key": "capa",
+        "done": false
+       },
+       {
+        "key": "lyric",
+        "done": false
+       },
+       {
+        "key": "shorts_pronto",
+        "done": false
+       },
+       {
+        "key": "pacote",
+        "done": false
+       },
+       {
+        "key": "upload",
+        "done": false
+       },
+       {
+        "key": "shorts_postado",
+        "done": false
+       },
+       {
+        "key": "routenote",
+        "done": false
+       }
+      ],
+      "youtubeUrl": "",
+      "shortsUrl": ""
      }
     ]
    }
@@ -992,7 +1616,7 @@
       "character": "Shadow",
       "songTitle": "I Am Atomic",
       "work": "The Eminence in Shadow",
-      "status": "agendado",
+      "status": "publicado",
       "releaseDate": "2026-12-22",
       "releaseTime": "11:00",
       "teaserDate": "2026-12-21",
@@ -1023,13 +1647,37 @@
       "teaserTime": "11:00"
      },
      {
+      "id": 20,
+      "category": "anime",
+      "character": "Monkey D. Luffy",
+      "songTitle": "A definir (letra pendente)",
+      "work": "One Piece",
+      "status": "em_producao",
+      "releaseDate": "2027-01-05",
+      "releaseTime": "11:00",
+      "teaserDate": null,
+      "teaserTime": null
+     },
+     {
       "id": 7,
       "category": "anime",
       "character": "Ace",
       "songTitle": "Fogo Eterno",
       "work": "One Piece",
       "status": "em_producao",
-      "releaseDate": "2027-01-05",
+      "releaseDate": "2027-01-12",
+      "releaseTime": "11:00",
+      "teaserDate": null,
+      "teaserTime": null
+     },
+     {
+      "id": 19,
+      "category": "anime",
+      "character": "Sabo",
+      "songTitle": "Imperador das Chamas",
+      "work": "One Piece",
+      "status": "em_producao",
+      "releaseDate": "2027-01-24",
       "releaseTime": "11:00",
       "teaserDate": null,
       "teaserTime": null
@@ -1041,19 +1689,7 @@
       "songTitle": "A Canção do Fantasma",
       "work": "One Piece",
       "status": "em_producao",
-      "releaseDate": "2027-01-12",
-      "releaseTime": "11:00",
-      "teaserDate": null,
-      "teaserTime": null
-     },
-     {
-      "id": 9,
-      "category": "anime",
-      "character": "Satoru Gojo",
-      "songTitle": "Olhos do Infinito",
-      "work": "Jujutsu Kaisen",
-      "status": "em_producao",
-      "releaseDate": "2027-01-17",
+      "releaseDate": "2027-01-31",
       "releaseTime": "11:00",
       "teaserDate": null,
       "teaserTime": null
@@ -1065,7 +1701,139 @@
       "songTitle": "O Último Sorriso",
       "work": "Naruto",
       "status": "em_producao",
-      "releaseDate": "2027-01-20",
+      "releaseDate": "2027-02-07",
+      "releaseTime": "11:00",
+      "teaserDate": null,
+      "teaserTime": null
+     },
+     {
+      "id": 21,
+      "category": "anime",
+      "character": "Naruto Uzumaki",
+      "songTitle": "A definir (letra pendente)",
+      "work": "Naruto Shippuden",
+      "status": "em_producao",
+      "releaseDate": "2027-02-14",
+      "releaseTime": "11:00",
+      "teaserDate": null,
+      "teaserTime": null
+     },
+     {
+      "id": 24,
+      "category": "anime",
+      "character": "Orochimaru",
+      "songTitle": "A definir (letra pendente)",
+      "work": "Naruto Shippuden",
+      "status": "em_producao",
+      "releaseDate": "2027-02-21",
+      "releaseTime": "11:00",
+      "teaserDate": null,
+      "teaserTime": null
+     },
+     {
+      "id": 23,
+      "category": "anime",
+      "character": "Sasuke Uchiha",
+      "songTitle": "A definir (letra pendente)",
+      "work": "Naruto Shippuden",
+      "status": "em_producao",
+      "releaseDate": "2027-02-28",
+      "releaseTime": "11:00",
+      "teaserDate": null,
+      "teaserTime": null
+     },
+     {
+      "id": 27,
+      "category": "anime",
+      "character": "Tsunade",
+      "songTitle": "A definir (letra pendente)",
+      "work": "Naruto Shippuden",
+      "status": "em_producao",
+      "releaseDate": "2027-03-07",
+      "releaseTime": "11:00",
+      "teaserDate": null,
+      "teaserTime": null
+     },
+     {
+      "id": 25,
+      "category": "anime",
+      "character": "Sakura Haruno",
+      "songTitle": "A definir (letra pendente)",
+      "work": "Naruto Shippuden",
+      "status": "em_producao",
+      "releaseDate": "2027-03-14",
+      "releaseTime": "11:00",
+      "teaserDate": null,
+      "teaserTime": null
+     },
+     {
+      "id": 26,
+      "category": "anime",
+      "character": "Naruto e Kurama",
+      "songTitle": "A definir (letra pendente)",
+      "work": "Naruto Shippuden",
+      "status": "em_producao",
+      "releaseDate": "2027-03-21",
+      "releaseTime": "11:00",
+      "teaserDate": null,
+      "teaserTime": null
+     },
+     {
+      "id": 22,
+      "category": "anime",
+      "character": "Naruto Uzumaki (Modo Bárion)",
+      "songTitle": "A definir (letra pendente)",
+      "work": "Boruto",
+      "status": "em_producao",
+      "releaseDate": "2027-03-28",
+      "releaseTime": "11:00",
+      "teaserDate": null,
+      "teaserTime": null
+     },
+     {
+      "id": 9,
+      "category": "anime",
+      "character": "Satoru Gojo",
+      "songTitle": "Olhos do Infinito",
+      "work": "Jujutsu Kaisen",
+      "status": "em_producao",
+      "releaseDate": "2027-04-04",
+      "releaseTime": "11:00",
+      "teaserDate": null,
+      "teaserTime": null
+     },
+     {
+      "id": 29,
+      "category": "anime",
+      "character": "Ryomen Sukuna",
+      "songTitle": "Rei das Maldições",
+      "work": "Jujutsu Kaisen",
+      "status": "em_producao",
+      "releaseDate": "2027-04-11",
+      "releaseTime": "11:00",
+      "teaserDate": null,
+      "teaserTime": null
+     },
+     {
+      "id": 28,
+      "category": "anime",
+      "character": "Yuji Itadori",
+      "songTitle": "Coração que Não Quebra",
+      "work": "Jujutsu Kaisen",
+      "status": "em_producao",
+      "releaseDate": "2027-04-18",
+      "releaseTime": "11:00",
+      "teaserDate": null,
+      "teaserTime": null
+     },
+     {
+      "id": 30,
+      "category": "anime",
+      "character": "Megumi Fushiguro",
+      "songTitle": "A definir (letra pendente)",
+      "work": "Jujutsu Kaisen",
+      "status": "em_producao",
+      "releaseDate": "2027-04-25",
       "releaseTime": "11:00",
       "teaserDate": null,
       "teaserTime": null
@@ -1233,7 +2001,7 @@
       "rnStatus": "In Review",
       "ytTitle": "Shadow | Marckv Beats - I AM ATOMIC (The Eminence in Shadow)",
       "hashtags": "#Shadow #TheEminenceInShadow #isekairap #animerapbr #marckvbeats",
-      "youtubeUrl": null,
+      "youtubeUrl": "https://youtube.com/watch?v=bsbPkp193WY",
       "checklist": [
        {
         "done": true,
@@ -1369,8 +2137,8 @@
       "work": "One Piece",
       "status": "agendado",
       "accent": "#ff8a2a",
-      "releaseAt": "2027-01-05T11:00:00-03:00",
-      "releaseLabel": "Terça · 05/01/2027 · 11h",
+      "releaseAt": "2027-01-12T11:00:00-03:00",
+      "releaseLabel": "Terça · 12/01/2027 · 11h",
       "rnStatus": "Aguardando novo áudio (barra 9,5)",
       "ytTitle": "Ace | FOGO ETERNO",
       "hashtags": "#Ace #PortgasDAce #OnePiece #RapGeek #RapAnime #animerapbr #marckvbeats",
@@ -1416,8 +2184,8 @@
       "work": "One Piece",
       "status": "agendado",
       "accent": "#57c8e8",
-      "releaseAt": "2027-01-12T11:00:00-03:00",
-      "releaseLabel": "Terça · 12/01/2027 · 11h",
+      "releaseAt": "2027-01-31T11:00:00-03:00",
+      "releaseLabel": "Domingo · 31/01/2027 · 11h",
       "rnStatus": "Aguardando novo áudio (barra 9,5)",
       "ytTitle": "Brook | A CANÇÃO DO FANTASMA",
       "hashtags": "#Brook #OnePiece #SoulKing #RapGeek #RapAnime #animerapbr #marckvbeats",
@@ -1463,8 +2231,8 @@
       "work": "Jujutsu Kaisen",
       "status": "agendado",
       "accent": "#8b5cf6",
-      "releaseAt": "2027-01-17T11:00:00-03:00",
-      "releaseLabel": "Domingo · 17/01/2027 · 11h",
+      "releaseAt": "2027-04-04T11:00:00-03:00",
+      "releaseLabel": "Domingo · 04/04/2027 · 11h",
       "rnStatus": "Aguardando áudio (barra 10,0)",
       "ytTitle": "Gojo | OLHOS DO INFINITO",
       "hashtags": "#Gojo #SatoruGojo #JujutsuKaisen #JJK #RapGeek #RapAnime #animerapbr #marckvbeats",
@@ -1510,8 +2278,8 @@
       "work": "Naruto",
       "status": "agendado",
       "accent": "#e5322d",
-      "releaseAt": "2027-01-20T11:00:00-03:00",
-      "releaseLabel": "Quarta · 20/01/2027 · 11h",
+      "releaseAt": "2027-02-07T11:00:00-03:00",
+      "releaseLabel": "Domingo · 07/02/2027 · 11h",
       "rnStatus": "Aguardando novo áudio (barra 9,5)",
       "ytTitle": "Jiraiya | O ÚLTIMO SORRISO",
       "hashtags": "#Jiraiya #Naruto #NarutoShippuden #RapGeek #RapAnime #animerapbr #marckvbeats",
@@ -1830,6 +2598,570 @@
         "label": "Fixar o comentário no vídeo"
        }
       ]
+     },
+     {
+      "id": 16,
+      "slug": "luffy",
+      "character": "Monkey D. Luffy",
+      "title": "A definir (letra pendente)",
+      "work": "One Piece",
+      "status": "agendado",
+      "accent": "#e63329",
+      "releaseAt": "2027-01-05T11:00:00-03:00",
+      "releaseLabel": "Terça · 05/01/2027 · 11h",
+      "rnStatus": null,
+      "ytTitle": null,
+      "hashtags": null,
+      "youtubeUrl": null,
+      "checklist": [
+       {
+        "done": false,
+        "itemKey": "youtube",
+        "label": "Subir o vídeo no YouTube"
+       },
+       {
+        "done": false,
+        "itemKey": "teaser",
+        "label": "Postar o teaser de véspera"
+       },
+       {
+        "done": false,
+        "itemKey": "shorts",
+        "label": "Agendar/postar os 3 Shorts"
+       },
+       {
+        "done": false,
+        "itemKey": "comunidade",
+        "label": "Post na Aba da Comunidade"
+       },
+       {
+        "done": false,
+        "itemKey": "routenote",
+        "label": "Envio na RouteNote"
+       },
+       {
+        "done": false,
+        "itemKey": "comentario",
+        "label": "Fixar o comentário no vídeo"
+       }
+      ]
+     },
+     {
+      "id": 17,
+      "slug": "sabo",
+      "character": "Sabo",
+      "title": "Imperador das Chamas",
+      "work": "One Piece",
+      "status": "agendado",
+      "accent": "#ff6a1a",
+      "releaseAt": "2027-01-24T11:00:00-03:00",
+      "releaseLabel": "Domingo · 24/01/2027 · 11h",
+      "rnStatus": null,
+      "ytTitle": null,
+      "hashtags": null,
+      "youtubeUrl": null,
+      "checklist": [
+       {
+        "done": false,
+        "itemKey": "youtube",
+        "label": "Subir o vídeo no YouTube"
+       },
+       {
+        "done": false,
+        "itemKey": "teaser",
+        "label": "Postar o teaser de véspera"
+       },
+       {
+        "done": false,
+        "itemKey": "shorts",
+        "label": "Agendar/postar os 3 Shorts"
+       },
+       {
+        "done": false,
+        "itemKey": "comunidade",
+        "label": "Post na Aba da Comunidade"
+       },
+       {
+        "done": false,
+        "itemKey": "routenote",
+        "label": "Envio na RouteNote"
+       },
+       {
+        "done": false,
+        "itemKey": "comentario",
+        "label": "Fixar o comentário no vídeo"
+       }
+      ]
+     },
+     {
+      "id": 18,
+      "slug": "sakura",
+      "character": "Sakura Haruno",
+      "title": "A definir (letra pendente)",
+      "work": "Naruto Shippuden",
+      "status": "agendado",
+      "accent": "#ec4899",
+      "releaseAt": "2027-03-14T11:00:00-03:00",
+      "releaseLabel": "Domingo · 14/03/2027 · 11h",
+      "rnStatus": null,
+      "ytTitle": null,
+      "hashtags": null,
+      "youtubeUrl": null,
+      "checklist": [
+       {
+        "done": false,
+        "itemKey": "youtube",
+        "label": "Subir o vídeo no YouTube"
+       },
+       {
+        "done": false,
+        "itemKey": "teaser",
+        "label": "Postar o teaser de véspera"
+       },
+       {
+        "done": false,
+        "itemKey": "shorts",
+        "label": "Agendar/postar os 3 Shorts"
+       },
+       {
+        "done": false,
+        "itemKey": "comunidade",
+        "label": "Post na Aba da Comunidade"
+       },
+       {
+        "done": false,
+        "itemKey": "routenote",
+        "label": "Envio na RouteNote"
+       },
+       {
+        "done": false,
+        "itemKey": "comentario",
+        "label": "Fixar o comentário no vídeo"
+       }
+      ]
+     },
+     {
+      "id": 19,
+      "slug": "orochimaru",
+      "character": "Orochimaru",
+      "title": "A definir (letra pendente)",
+      "work": "Naruto Shippuden",
+      "status": "agendado",
+      "accent": "#6d28d9",
+      "releaseAt": "2027-02-21T11:00:00-03:00",
+      "releaseLabel": "Domingo · 21/02/2027 · 11h",
+      "rnStatus": null,
+      "ytTitle": null,
+      "hashtags": null,
+      "youtubeUrl": null,
+      "checklist": [
+       {
+        "done": false,
+        "itemKey": "youtube",
+        "label": "Subir o vídeo no YouTube"
+       },
+       {
+        "done": false,
+        "itemKey": "teaser",
+        "label": "Postar o teaser de véspera"
+       },
+       {
+        "done": false,
+        "itemKey": "shorts",
+        "label": "Agendar/postar os 3 Shorts"
+       },
+       {
+        "done": false,
+        "itemKey": "comunidade",
+        "label": "Post na Aba da Comunidade"
+       },
+       {
+        "done": false,
+        "itemKey": "routenote",
+        "label": "Envio na RouteNote"
+       },
+       {
+        "done": false,
+        "itemKey": "comentario",
+        "label": "Fixar o comentário no vídeo"
+       }
+      ]
+     },
+     {
+      "id": 20,
+      "slug": "naruto",
+      "character": "Naruto Uzumaki",
+      "title": "A definir (letra pendente)",
+      "work": "Naruto Shippuden",
+      "status": "agendado",
+      "accent": "#f97316",
+      "releaseAt": "2027-02-14T11:00:00-03:00",
+      "releaseLabel": "Domingo · 14/02/2027 · 11h",
+      "rnStatus": null,
+      "ytTitle": null,
+      "hashtags": null,
+      "youtubeUrl": null,
+      "checklist": [
+       {
+        "done": false,
+        "itemKey": "youtube",
+        "label": "Subir o vídeo no YouTube"
+       },
+       {
+        "done": false,
+        "itemKey": "teaser",
+        "label": "Postar o teaser de véspera"
+       },
+       {
+        "done": false,
+        "itemKey": "shorts",
+        "label": "Agendar/postar os 3 Shorts"
+       },
+       {
+        "done": false,
+        "itemKey": "comunidade",
+        "label": "Post na Aba da Comunidade"
+       },
+       {
+        "done": false,
+        "itemKey": "routenote",
+        "label": "Envio na RouteNote"
+       },
+       {
+        "done": false,
+        "itemKey": "comentario",
+        "label": "Fixar o comentário no vídeo"
+       }
+      ]
+     },
+     {
+      "id": 21,
+      "slug": "sasuke",
+      "character": "Sasuke Uchiha",
+      "title": "A definir (letra pendente)",
+      "work": "Naruto Shippuden",
+      "status": "agendado",
+      "accent": "#7c3aed",
+      "releaseAt": "2027-02-28T11:00:00-03:00",
+      "releaseLabel": "Domingo · 28/02/2027 · 11h",
+      "rnStatus": null,
+      "ytTitle": null,
+      "hashtags": null,
+      "youtubeUrl": null,
+      "checklist": [
+       {
+        "done": false,
+        "itemKey": "youtube",
+        "label": "Subir o vídeo no YouTube"
+       },
+       {
+        "done": false,
+        "itemKey": "teaser",
+        "label": "Postar o teaser de véspera"
+       },
+       {
+        "done": false,
+        "itemKey": "shorts",
+        "label": "Agendar/postar os 3 Shorts"
+       },
+       {
+        "done": false,
+        "itemKey": "comunidade",
+        "label": "Post na Aba da Comunidade"
+       },
+       {
+        "done": false,
+        "itemKey": "routenote",
+        "label": "Envio na RouteNote"
+       },
+       {
+        "done": false,
+        "itemKey": "comentario",
+        "label": "Fixar o comentário no vídeo"
+       }
+      ]
+     },
+     {
+      "id": 22,
+      "slug": "tsunade",
+      "character": "Tsunade",
+      "title": "A definir (letra pendente)",
+      "work": "Naruto Shippuden",
+      "status": "agendado",
+      "accent": "#16a34a",
+      "releaseAt": "2027-03-07T11:00:00-03:00",
+      "releaseLabel": "Domingo · 07/03/2027 · 11h",
+      "rnStatus": null,
+      "ytTitle": null,
+      "hashtags": null,
+      "youtubeUrl": null,
+      "checklist": [
+       {
+        "done": false,
+        "itemKey": "youtube",
+        "label": "Subir o vídeo no YouTube"
+       },
+       {
+        "done": false,
+        "itemKey": "teaser",
+        "label": "Postar o teaser de véspera"
+       },
+       {
+        "done": false,
+        "itemKey": "shorts",
+        "label": "Agendar/postar os 3 Shorts"
+       },
+       {
+        "done": false,
+        "itemKey": "comunidade",
+        "label": "Post na Aba da Comunidade"
+       },
+       {
+        "done": false,
+        "itemKey": "routenote",
+        "label": "Envio na RouteNote"
+       },
+       {
+        "done": false,
+        "itemKey": "comentario",
+        "label": "Fixar o comentário no vídeo"
+       }
+      ]
+     },
+     {
+      "id": 23,
+      "slug": "naruto-barion",
+      "character": "Naruto Uzumaki (Modo Bárion)",
+      "title": "A definir (letra pendente)",
+      "work": "Boruto",
+      "status": "agendado",
+      "accent": "#dc2626",
+      "releaseAt": "2027-03-28T11:00:00-03:00",
+      "releaseLabel": "Domingo · 28/03/2027 · 11h",
+      "rnStatus": null,
+      "ytTitle": null,
+      "hashtags": null,
+      "youtubeUrl": null,
+      "checklist": [
+       {
+        "done": false,
+        "itemKey": "youtube",
+        "label": "Subir o vídeo no YouTube"
+       },
+       {
+        "done": false,
+        "itemKey": "teaser",
+        "label": "Postar o teaser de véspera"
+       },
+       {
+        "done": false,
+        "itemKey": "shorts",
+        "label": "Agendar/postar os 3 Shorts"
+       },
+       {
+        "done": false,
+        "itemKey": "comunidade",
+        "label": "Post na Aba da Comunidade"
+       },
+       {
+        "done": false,
+        "itemKey": "routenote",
+        "label": "Envio na RouteNote"
+       },
+       {
+        "done": false,
+        "itemKey": "comentario",
+        "label": "Fixar o comentário no vídeo"
+       }
+      ]
+     },
+     {
+      "id": 24,
+      "slug": "naruto-kurama",
+      "character": "Naruto e Kurama",
+      "title": "A definir (letra pendente)",
+      "work": "Naruto Shippuden",
+      "status": "agendado",
+      "accent": "#ea580c",
+      "releaseAt": "2027-03-21T11:00:00-03:00",
+      "releaseLabel": "Domingo · 21/03/2027 · 11h",
+      "rnStatus": null,
+      "ytTitle": null,
+      "hashtags": null,
+      "youtubeUrl": null,
+      "checklist": [
+       {
+        "done": false,
+        "itemKey": "youtube",
+        "label": "Subir o vídeo no YouTube"
+       },
+       {
+        "done": false,
+        "itemKey": "teaser",
+        "label": "Postar o teaser de véspera"
+       },
+       {
+        "done": false,
+        "itemKey": "shorts",
+        "label": "Agendar/postar os 3 Shorts"
+       },
+       {
+        "done": false,
+        "itemKey": "comunidade",
+        "label": "Post na Aba da Comunidade"
+       },
+       {
+        "done": false,
+        "itemKey": "routenote",
+        "label": "Envio na RouteNote"
+       },
+       {
+        "done": false,
+        "itemKey": "comentario",
+        "label": "Fixar o comentário no vídeo"
+       }
+      ]
+     },
+     {
+      "id": 25,
+      "slug": "sukuna",
+      "character": "Ryomen Sukuna",
+      "title": "Rei das Maldições",
+      "work": "Jujutsu Kaisen",
+      "status": "agendado",
+      "accent": "#dc2626",
+      "releaseAt": "2027-04-11T11:00:00-03:00",
+      "releaseLabel": "Domingo · 11/04/2027 · 11h",
+      "rnStatus": null,
+      "ytTitle": null,
+      "hashtags": null,
+      "youtubeUrl": null,
+      "checklist": [
+       {
+        "done": false,
+        "itemKey": "youtube",
+        "label": "Subir o vídeo no YouTube"
+       },
+       {
+        "done": false,
+        "itemKey": "teaser",
+        "label": "Postar o teaser de véspera"
+       },
+       {
+        "done": false,
+        "itemKey": "shorts",
+        "label": "Agendar/postar os 3 Shorts"
+       },
+       {
+        "done": false,
+        "itemKey": "comunidade",
+        "label": "Post na Aba da Comunidade"
+       },
+       {
+        "done": false,
+        "itemKey": "routenote",
+        "label": "Envio na RouteNote"
+       },
+       {
+        "done": false,
+        "itemKey": "comentario",
+        "label": "Fixar o comentário no vídeo"
+       }
+      ]
+     },
+     {
+      "id": 26,
+      "slug": "yuji",
+      "character": "Yuji Itadori",
+      "title": "Coração que Não Quebra",
+      "work": "Jujutsu Kaisen",
+      "status": "agendado",
+      "accent": "#ef4444",
+      "releaseAt": "2027-04-18T11:00:00-03:00",
+      "releaseLabel": "Domingo · 18/04/2027 · 11h",
+      "rnStatus": null,
+      "ytTitle": null,
+      "hashtags": null,
+      "youtubeUrl": null,
+      "checklist": [
+       {
+        "done": false,
+        "itemKey": "youtube",
+        "label": "Subir o vídeo no YouTube"
+       },
+       {
+        "done": false,
+        "itemKey": "teaser",
+        "label": "Postar o teaser de véspera"
+       },
+       {
+        "done": false,
+        "itemKey": "shorts",
+        "label": "Agendar/postar os 3 Shorts"
+       },
+       {
+        "done": false,
+        "itemKey": "comunidade",
+        "label": "Post na Aba da Comunidade"
+       },
+       {
+        "done": false,
+        "itemKey": "routenote",
+        "label": "Envio na RouteNote"
+       },
+       {
+        "done": false,
+        "itemKey": "comentario",
+        "label": "Fixar o comentário no vídeo"
+       }
+      ]
+     },
+     {
+      "id": 27,
+      "slug": "megumi",
+      "character": "Megumi Fushiguro",
+      "title": "A definir (letra pendente)",
+      "work": "Jujutsu Kaisen",
+      "status": "agendado",
+      "accent": "#1e40af",
+      "releaseAt": "2027-04-25T11:00:00-03:00",
+      "releaseLabel": "Domingo · 25/04/2027 · 11h",
+      "rnStatus": null,
+      "ytTitle": null,
+      "hashtags": null,
+      "youtubeUrl": null,
+      "checklist": [
+       {
+        "done": false,
+        "itemKey": "youtube",
+        "label": "Subir o vídeo no YouTube"
+       },
+       {
+        "done": false,
+        "itemKey": "teaser",
+        "label": "Postar o teaser de véspera"
+       },
+       {
+        "done": false,
+        "itemKey": "shorts",
+        "label": "Agendar/postar os 3 Shorts"
+       },
+       {
+        "done": false,
+        "itemKey": "comunidade",
+        "label": "Post na Aba da Comunidade"
+       },
+       {
+        "done": false,
+        "itemKey": "routenote",
+        "label": "Envio na RouteNote"
+       },
+       {
+        "done": false,
+        "itemKey": "comentario",
+        "label": "Fixar o comentário no vídeo"
+       }
+      ]
      }
     ]
    }
@@ -1837,316 +3169,230 @@
   "videos": {
    "label": "Vídeos e Capas",
    "data": {
-    "changes": [
+    "songs": [
      {
-      "id": 62,
-      "title": "Shadow — status atualizado pra publicado",
-      "occurredAt": "2026-12-22"
-     },
-     {
-      "id": 61,
-      "title": "Shadow — MV completo (teste) adicionado",
-      "occurredAt": "2026-12-22"
-     },
-     {
-      "id": 60,
-      "title": "Shadow — Reel do refrão adicionado",
-      "occurredAt": "2026-12-21"
-     },
-     {
-      "id": 59,
-      "title": "Shadow — Short do refrão adicionado",
-      "occurredAt": "2026-12-21"
-     },
-     {
-      "id": 58,
-      "title": "Cha Hae-In — observações atualizadas",
-      "occurredAt": "2026-12-20"
-     },
-     {
-      "id": 57,
-      "title": "Sung Jinwoo — observações atualizadas",
-      "occurredAt": "2026-12-20"
-     },
-     {
-      "id": 56,
-      "title": "Igris — observações atualizadas",
-      "occurredAt": "2026-12-20"
-     },
-     {
-      "id": 55,
-      "title": "Beru — observações atualizadas",
-      "occurredAt": "2026-12-20"
-     },
-     {
-      "id": 54,
-      "title": "Billy — observações atualizadas",
-      "occurredAt": "2026-12-20"
-     },
-     {
-      "id": 53,
-      "title": "Satoru Gojo — música atualizada",
-      "occurredAt": "2026-12-20"
-     },
-     {
-      "id": 52,
-      "title": "Batman — música atualizada",
-      "occurredAt": "2026-12-20"
-     },
-     {
-      "id": 51,
-      "title": "Godzilla — música atualizada",
-      "occurredAt": "2026-12-20"
-     },
-     {
-      "id": 50,
-      "title": "Jiraiya — observações atualizadas",
-      "occurredAt": "2026-12-20"
-     },
-     {
-      "id": 49,
-      "title": "Portgas D. Ace — observações atualizadas",
-      "occurredAt": "2026-12-20"
-     },
-     {
-      "id": 48,
-      "title": "Brook — observações atualizadas",
-      "occurredAt": "2026-12-20"
-     },
-     {
-      "id": 47,
-      "title": "Miles Morales — observações atualizadas",
-      "occurredAt": "2026-12-20"
-     },
-     {
-      "id": 46,
-      "title": "Shadow — observações atualizadas",
-      "occurredAt": "2026-12-20"
-     },
-     {
-      "id": 45,
-      "title": "Doutor Destino — status atualizado pra publicado",
-      "occurredAt": "2026-12-20"
-     },
-     {
-      "id": 44,
-      "title": "Shadow — música atualizada",
-      "occurredAt": "2026-12-19"
-     },
-     {
-      "id": 43,
-      "title": "Miles Morales — status atualizado pra em produção",
-      "occurredAt": "2026-12-18"
-     },
-     {
-      "id": 42,
-      "title": "Shadow — status atualizado pra agendado",
-      "occurredAt": "2026-12-18"
-     },
-     {
-      "id": 41,
-      "title": "Miles Morales — status atualizado pra em produção",
-      "occurredAt": "2026-12-18"
-     },
-     {
-      "id": 40,
-      "title": "Doutor Destino — status atualizado pra agendado",
-      "occurredAt": "2026-12-18"
-     },
-     {
-      "id": 39,
-      "title": "Shadow — status atualizado pra agendado",
-      "occurredAt": "2026-12-18"
-     },
-     {
-      "id": 38,
-      "title": "Jiraiya — status atualizado pra em produção",
-      "occurredAt": "2026-12-18"
-     },
-     {
-      "id": 37,
-      "title": "Brook — status atualizado pra em produção",
-      "occurredAt": "2026-12-18"
-     },
-     {
-      "id": 36,
-      "title": "Portgas D. Ace — status atualizado pra em produção",
-      "occurredAt": "2026-12-18"
-     },
-     {
-      "id": 35,
-      "title": "Shadow — status atualizado pra agendado",
-      "occurredAt": "2026-12-18"
-     },
-     {
-      "id": 34,
-      "title": "Shadow — status atualizado pra agendado",
-      "occurredAt": "2026-12-18"
-     },
-     {
-      "id": 33,
-      "title": "Shadow — status atualizado pra agendado",
-      "occurredAt": "2026-12-18"
-     },
-     {
-      "id": 32,
-      "title": "Miles Morales — status atualizado pra em produção",
-      "occurredAt": "2026-12-18"
-     },
-     {
-      "id": 31,
-      "title": "Shadow — status atualizado pra agendado",
-      "occurredAt": "2026-12-18"
-     },
-     {
-      "id": 30,
-      "title": "Shorts único do refrão — I Am Atomic (v2) — novo vídeo cadastrado",
-      "occurredAt": "2026-12-18"
-     },
-     {
-      "id": 29,
-      "title": "Shorts 3 do Shadow — vídeo removido",
-      "occurredAt": "2026-12-18"
-     },
-     {
-      "id": 28,
-      "title": "Shorts 1 do Shadow — vídeo removido",
-      "occurredAt": "2026-12-18"
-     },
-     {
-      "id": 27,
-      "title": "Shadow — status atualizado pra agendado",
-      "occurredAt": "2026-12-18"
-     },
-     {
-      "id": 26,
-      "title": "Shorts 2 do Shadow — vídeo removido",
-      "occurredAt": "2026-12-18"
-     },
-     {
-      "id": 25,
-      "title": "Shadow — status atualizado pra em produção",
-      "occurredAt": "2026-12-18"
-     },
-     {
-      "id": 24,
-      "title": "Jiraiya — status atualizado pra em produção",
-      "occurredAt": "2026-12-17"
-     },
-     {
-      "id": 23,
-      "title": "Billy — status atualizado pra em produção",
-      "occurredAt": "2026-12-17"
-     },
-     {
-      "id": 22,
-      "title": "Batman — nova música cadastrada",
-      "occurredAt": "2026-12-17"
-     },
-     {
-      "id": 21,
-      "title": "Satoru Gojo — nova música cadastrada",
-      "occurredAt": "2026-12-17"
-     },
-     {
-      "id": 20,
-      "title": "Godzilla — nova música cadastrada",
-      "occurredAt": "2026-12-17"
-     },
-     {
-      "id": 19,
-      "title": "Billy — nova música cadastrada",
-      "occurredAt": "2026-12-17"
-     },
-     {
-      "id": 18,
-      "title": "AMVs de Jiraiya, Ace e Brook produzidos — aguardando novo áudio",
-      "occurredAt": "2026-12-17"
-     },
-     {
-      "id": 17,
-      "title": "Reels e Shorts — auditoria completa",
-      "occurredAt": "2026-12-17"
-     },
-     {
-      "id": 16,
-      "title": "Cha Hae-In — novo AMV cadastrado",
-      "occurredAt": "2026-12-17"
-     },
-     {
-      "id": 15,
-      "title": "Sung Jinwoo — novo AMV cadastrado",
-      "occurredAt": "2026-12-17"
-     },
-     {
-      "id": 14,
-      "title": "Igris — novo AMV cadastrado",
-      "occurredAt": "2026-12-17"
-     },
-     {
-      "id": 13,
-      "title": "Beru — novo AMV cadastrado",
-      "occurredAt": "2026-12-17"
-     },
-     {
-      "id": 12,
-      "title": "“O Que Restou de Nós” (Joel e Ellie) CANCELADO definitivamente",
-      "occurredAt": "2026-12-17"
-     },
-     {
-      "id": 11,
-      "title": "Brook — novo AMV cadastrado",
-      "occurredAt": "2026-12-16"
-     },
-     {
-      "id": 10,
-      "title": "Ace (Portgas D. Ace) — novo AMV cadastrado",
-      "occurredAt": "2026-12-16"
-     },
-     {
-      "id": 9,
-      "title": "Jiraiya — novo AMV cadastrado",
-      "occurredAt": "2026-12-16"
-     },
-     {
-      "id": 8,
-      "title": "Shadow — AMV aprovado com a fala original",
-      "occurredAt": "2026-12-16"
-     },
-     {
-      "id": 7,
-      "title": "“O Que Restou de Nós” (Joel e Ellie) ADIADO sem data",
-      "occurredAt": "2026-12-16"
-     },
-     {
-      "id": 6,
-      "title": "Novo dia no canal: quinta 19h série/jogos",
-      "occurredAt": "2026-12-16"
-     },
-     {
-      "id": 5,
-      "title": "Joel e Ellie — letra final, violão sem piano",
-      "occurredAt": "2026-12-16"
-     },
-     {
-      "id": 4,
-      "title": "Identidade nova: marca MB tech sem seta",
-      "occurredAt": "2026-12-16"
-     },
-     {
-      "id": 3,
-      "title": "Shadow — AMV refeito com a textura antiga",
-      "occurredAt": "2026-12-15"
+      "id": 1,
+      "slug": "makoto",
+      "character": "Makoto",
+      "songTitle": "Arqueiro Sem Limite",
+      "work": "Tsukimichi",
+      "fullTitle": "Rap do Makoto | Marckv Beats - ARQUEIRO SEM LIMITE (Tsukimichi)",
+      "status": "publicado",
+      "releaseDate": "2026-12-13",
+      "releaseTime": null,
+      "powerColor": "#eab308",
+      "youtubeUrl": "https://youtu.be/YoyC3GITzbc",
+      "sortOrder": 1
      },
      {
       "id": 2,
-      "title": "Doutor Destino — AMV v3 aprovado",
-      "occurredAt": "2026-12-15"
+      "slug": "kirito",
+      "character": "Kirito",
+      "songTitle": "Espadachim Negro",
+      "work": "Sword Art Online",
+      "fullTitle": "Rap do Kirito | Marckv Beats - ESPADACHIM NEGRO (Sword Art Online)",
+      "status": "publicado",
+      "releaseDate": "2026-12-15",
+      "releaseTime": "19:00",
+      "powerColor": "#22d3ee",
+      "youtubeUrl": "https://www.youtube.com/watch?v=Ce2qqfTFCMo",
+      "sortOrder": 2
      },
      {
-      "id": 1,
-      "title": "Ordem de lançamento invertida: Doom × Miles",
-      "occurredAt": "2026-12-15"
+      "id": 3,
+      "slug": "doutor-destino",
+      "character": "Doutor Destino",
+      "songTitle": "Trono de Ferro",
+      "work": "Marvel",
+      "fullTitle": "Doutor Destino | Marckv Beats - TRONO DE FERRO (Vingadores Doomsday)",
+      "status": "publicado",
+      "releaseDate": "2026-12-19",
+      "releaseTime": "11:00",
+      "powerColor": "#22c55e",
+      "youtubeUrl": "https://www.youtube.com/watch?v=pfU5TOcj2fA",
+      "sortOrder": 3
+     },
+     {
+      "id": 4,
+      "slug": "shadow",
+      "character": "Shadow",
+      "songTitle": "I Am Atomic",
+      "work": "The Eminence in Shadow",
+      "fullTitle": "Rap do Shadow | Marckv Beats - I AM ATOMIC (The Eminence in Shadow)",
+      "status": "publicado",
+      "releaseDate": "2026-12-22",
+      "releaseTime": "11:00",
+      "powerColor": "#a855f7",
+      "youtubeUrl": "https://youtube.com/watch?v=bsbPkp193WY",
+      "sortOrder": 4
+     },
+     {
+      "id": 5,
+      "slug": "miles-morales",
+      "character": "Miles Morales",
+      "songTitle": "Salto de Fé",
+      "work": "Aranhaverso",
+      "fullTitle": "Rap do Miles Morales | Marckv Beats - SALTO DE FÉ (Aranhaverso)",
+      "status": "em_producao",
+      "releaseDate": "2026-12-26",
+      "releaseTime": "11:00",
+      "powerColor": "#ef4444",
+      "youtubeUrl": null,
+      "sortOrder": 5
+     },
+     {
+      "id": 6,
+      "slug": "jiraiya",
+      "character": "Jiraiya",
+      "songTitle": "O Último Sorriso",
+      "work": "Naruto",
+      "fullTitle": "Rap do Jiraiya | Marckv Beats - O ÚLTIMO SORRISO (Naruto)",
+      "status": "em_producao",
+      "releaseDate": "2027-01-20",
+      "releaseTime": "11:00",
+      "powerColor": "#c93b2e",
+      "youtubeUrl": null,
+      "sortOrder": 6
+     },
+     {
+      "id": 7,
+      "slug": "ace",
+      "character": "Portgas D. Ace",
+      "songTitle": "Fogo Eterno",
+      "work": "One Piece",
+      "fullTitle": "Rap do Ace | Marckv Beats - FOGO ETERNO (One Piece)",
+      "status": "em_producao",
+      "releaseDate": "2027-01-05",
+      "releaseTime": "11:00",
+      "powerColor": "#f07d18",
+      "youtubeUrl": null,
+      "sortOrder": 7
+     },
+     {
+      "id": 8,
+      "slug": "brook",
+      "character": "Brook",
+      "songTitle": "A Canção do Fantasma",
+      "work": "One Piece",
+      "fullTitle": "Rap do Brook | Marckv Beats - A CANÇÃO DO FANTASMA (One Piece)",
+      "status": "em_producao",
+      "releaseDate": "2027-01-12",
+      "releaseTime": "11:00",
+      "powerColor": "#4fa8c9",
+      "youtubeUrl": null,
+      "sortOrder": 8
+     },
+     {
+      "id": 10,
+      "slug": "beru",
+      "character": "Beru",
+      "songTitle": "Formiga Rainha",
+      "work": "Solo Leveling",
+      "fullTitle": "Rap do Beru | Marckv Beats - FORMIGA RAINHA (Solo Leveling)",
+      "status": "adiado",
+      "releaseDate": null,
+      "releaseTime": null,
+      "powerColor": "#1faa59",
+      "youtubeUrl": null,
+      "sortOrder": 10
+     },
+     {
+      "id": 11,
+      "slug": "igris",
+      "character": "Igris",
+      "songTitle": "Cavaleiro Vermelho",
+      "work": "Solo Leveling",
+      "fullTitle": "Rap do Igris | Marckv Beats - CAVALEIRO VERMELHO (Solo Leveling)",
+      "status": "adiado",
+      "releaseDate": null,
+      "releaseTime": null,
+      "powerColor": "#dc2626",
+      "youtubeUrl": null,
+      "sortOrder": 11
+     },
+     {
+      "id": 12,
+      "slug": "sung-jinwoo",
+      "character": "Sung Jinwoo",
+      "songTitle": "Monarca das Sombras",
+      "work": "Solo Leveling",
+      "fullTitle": "Rap do Sung Jinwoo | Marckv Beats - MONARCA DAS SOMBRAS (Solo Leveling)",
+      "status": "adiado",
+      "releaseDate": null,
+      "releaseTime": null,
+      "powerColor": "#7c3aed",
+      "youtubeUrl": null,
+      "sortOrder": 12
+     },
+     {
+      "id": 13,
+      "slug": "cha-hae-in",
+      "character": "Cha Hae-In",
+      "songTitle": "Lâmina de Luz",
+      "work": "Solo Leveling",
+      "fullTitle": "Rap do Cha Hae-In | Marckv Beats - LÂMINA DE LUZ (Solo Leveling)",
+      "status": "adiado",
+      "releaseDate": null,
+      "releaseTime": null,
+      "powerColor": "#f5c542",
+      "youtubeUrl": null,
+      "sortOrder": 13
+     },
+     {
+      "id": 14,
+      "slug": "billy-1797519363701",
+      "character": "Billy",
+      "songTitle": "Magia Azul do Herdeiro",
+      "work": "VisionQuest",
+      "fullTitle": "Rap do Billy | Marckv Beats - MAGIA AZUL DO HERDEIRO (VisionQuest)",
+      "status": "em_producao",
+      "releaseDate": "2026-12-29",
+      "releaseTime": "19:00",
+      "powerColor": "azul",
+      "youtubeUrl": null,
+      "sortOrder": 140
+     },
+     {
+      "id": 15,
+      "slug": "godzilla-1797519363789",
+      "character": "Godzilla",
+      "songTitle": "Sopro Azul do Rei Colossal",
+      "work": "Godzilla e Kong: Supernova",
+      "fullTitle": "Rap do Godzilla | Marckv Beats - SOPRO AZUL DO REI COLOSSAL (Godzilla e Kong: Supernova)",
+      "status": "adiado",
+      "releaseDate": null,
+      "releaseTime": null,
+      "powerColor": "azul",
+      "youtubeUrl": null,
+      "sortOrder": 150
+     },
+     {
+      "id": 16,
+      "slug": "satoru-gojo-1797519363876",
+      "character": "Satoru Gojo",
+      "songTitle": "Olhos do Infinito",
+      "work": "Jujutsu Kaisen",
+      "fullTitle": "Rap do Satoru Gojo | Marckv Beats - OLHOS DO INFINITO (Jujutsu Kaisen)",
+      "status": "em_producao",
+      "releaseDate": "2027-01-17",
+      "releaseTime": "11:00",
+      "powerColor": "roxo",
+      "youtubeUrl": null,
+      "sortOrder": 160
+     },
+     {
+      "id": 17,
+      "slug": "batman-1797519363972",
+      "character": "Batman",
+      "songTitle": "Cavaleiro Sem Medo de Deuses",
+      "work": "Injustice 3",
+      "fullTitle": "Rap do Batman | Marckv Beats - CAVALEIRO SEM MEDO DE DEUSES (Injustice 3)",
+      "status": "adiado",
+      "releaseDate": null,
+      "releaseTime": null,
+      "powerColor": "preto",
+      "youtubeUrl": null,
+      "sortOrder": 170
      }
     ],
     "shorts": [
@@ -2475,230 +3721,331 @@
       "status": "published"
      }
     ],
-    "songs": [
+    "changes": [
      {
-      "id": 1,
-      "slug": "makoto",
-      "character": "Makoto",
-      "songTitle": "Arqueiro Sem Limite",
-      "work": "Tsukimichi",
-      "fullTitle": "Rap do Makoto | Marckv Beats - ARQUEIRO SEM LIMITE (Tsukimichi)",
-      "status": "publicado",
-      "releaseDate": "2026-12-13",
-      "releaseTime": null,
-      "powerColor": "#eab308",
-      "youtubeUrl": "https://youtu.be/YoyC3GITzbc",
-      "sortOrder": 1
+      "id": 65,
+      "title": "Godzilla — status atualizado pra adiado",
+      "occurredAt": "2026-12-22"
      },
      {
-      "id": 2,
-      "slug": "kirito",
-      "character": "Kirito",
-      "songTitle": "Espadachim Negro",
-      "work": "Sword Art Online",
-      "fullTitle": "Rap do Kirito | Marckv Beats - ESPADACHIM NEGRO (Sword Art Online)",
-      "status": "publicado",
-      "releaseDate": "2026-12-15",
-      "releaseTime": "19:00",
-      "powerColor": "#22d3ee",
-      "youtubeUrl": "https://www.youtube.com/watch?v=Ce2qqfTFCMo",
-      "sortOrder": 2
+      "id": 64,
+      "title": "Shadow — link do YouTube atualizado",
+      "occurredAt": "2026-12-22"
      },
      {
-      "id": 3,
-      "slug": "doutor-destino",
-      "character": "Doutor Destino",
-      "songTitle": "Trono de Ferro",
-      "work": "Marvel",
-      "fullTitle": "Doutor Destino | Marckv Beats - TRONO DE FERRO (Vingadores Doomsday)",
-      "status": "publicado",
-      "releaseDate": "2026-12-19",
-      "releaseTime": "11:00",
-      "powerColor": "#22c55e",
-      "youtubeUrl": "https://www.youtube.com/watch?v=pfU5TOcj2fA",
-      "sortOrder": 3
+      "id": 63,
+      "title": "Batman — status atualizado pra adiado",
+      "occurredAt": "2026-12-22"
      },
      {
-      "id": 4,
-      "slug": "shadow",
-      "character": "Shadow",
-      "songTitle": "I Am Atomic",
-      "work": "The Eminence in Shadow",
-      "fullTitle": "Rap do Shadow | Marckv Beats - I AM ATOMIC (The Eminence in Shadow)",
-      "status": "publicado",
-      "releaseDate": "2026-12-22",
-      "releaseTime": "11:00",
-      "powerColor": "#a855f7",
-      "youtubeUrl": null,
-      "sortOrder": 4
+      "id": 62,
+      "title": "Shadow — status atualizado pra publicado",
+      "occurredAt": "2026-12-22"
      },
      {
-      "id": 5,
-      "slug": "miles-morales",
-      "character": "Miles Morales",
-      "songTitle": "Salto de Fé",
-      "work": "Aranhaverso",
-      "fullTitle": "Rap do Miles Morales | Marckv Beats - SALTO DE FÉ (Aranhaverso)",
-      "status": "em_producao",
-      "releaseDate": "2026-12-26",
-      "releaseTime": "11:00",
-      "powerColor": "#ef4444",
-      "youtubeUrl": null,
-      "sortOrder": 5
+      "id": 61,
+      "title": "Shadow — MV completo (teste) adicionado",
+      "occurredAt": "2026-12-22"
      },
      {
-      "id": 6,
-      "slug": "jiraiya",
-      "character": "Jiraiya",
-      "songTitle": "O Último Sorriso",
-      "work": "Naruto",
-      "fullTitle": "Rap do Jiraiya | Marckv Beats - O ÚLTIMO SORRISO (Naruto)",
-      "status": "em_producao",
-      "releaseDate": "2027-01-20",
-      "releaseTime": "11:00",
-      "powerColor": "#c93b2e",
-      "youtubeUrl": null,
-      "sortOrder": 6
+      "id": 60,
+      "title": "Shadow — Reel do refrão adicionado",
+      "occurredAt": "2026-12-21"
      },
      {
-      "id": 7,
-      "slug": "ace",
-      "character": "Portgas D. Ace",
-      "songTitle": "Fogo Eterno",
-      "work": "One Piece",
-      "fullTitle": "Rap do Ace | Marckv Beats - FOGO ETERNO (One Piece)",
-      "status": "em_producao",
-      "releaseDate": "2027-01-05",
-      "releaseTime": "11:00",
-      "powerColor": "#f07d18",
-      "youtubeUrl": null,
-      "sortOrder": 7
+      "id": 59,
+      "title": "Shadow — Short do refrão adicionado",
+      "occurredAt": "2026-12-21"
      },
      {
-      "id": 8,
-      "slug": "brook",
-      "character": "Brook",
-      "songTitle": "A Canção do Fantasma",
-      "work": "One Piece",
-      "fullTitle": "Rap do Brook | Marckv Beats - A CANÇÃO DO FANTASMA (One Piece)",
-      "status": "em_producao",
-      "releaseDate": "2027-01-12",
-      "releaseTime": "11:00",
-      "powerColor": "#4fa8c9",
-      "youtubeUrl": null,
-      "sortOrder": 8
+      "id": 58,
+      "title": "Cha Hae-In — observações atualizadas",
+      "occurredAt": "2026-12-20"
      },
      {
-      "id": 10,
-      "slug": "beru",
-      "character": "Beru",
-      "songTitle": "Formiga Rainha",
-      "work": "Solo Leveling",
-      "fullTitle": "Rap do Beru | Marckv Beats - FORMIGA RAINHA (Solo Leveling)",
-      "status": "adiado",
-      "releaseDate": null,
-      "releaseTime": null,
-      "powerColor": "#1faa59",
-      "youtubeUrl": null,
-      "sortOrder": 10
+      "id": 57,
+      "title": "Sung Jinwoo — observações atualizadas",
+      "occurredAt": "2026-12-20"
      },
      {
-      "id": 11,
-      "slug": "igris",
-      "character": "Igris",
-      "songTitle": "Cavaleiro Vermelho",
-      "work": "Solo Leveling",
-      "fullTitle": "Rap do Igris | Marckv Beats - CAVALEIRO VERMELHO (Solo Leveling)",
-      "status": "adiado",
-      "releaseDate": null,
-      "releaseTime": null,
-      "powerColor": "#dc2626",
-      "youtubeUrl": null,
-      "sortOrder": 11
+      "id": 56,
+      "title": "Igris — observações atualizadas",
+      "occurredAt": "2026-12-20"
      },
      {
-      "id": 12,
-      "slug": "sung-jinwoo",
-      "character": "Sung Jinwoo",
-      "songTitle": "Monarca das Sombras",
-      "work": "Solo Leveling",
-      "fullTitle": "Rap do Sung Jinwoo | Marckv Beats - MONARCA DAS SOMBRAS (Solo Leveling)",
-      "status": "adiado",
-      "releaseDate": null,
-      "releaseTime": null,
-      "powerColor": "#7c3aed",
-      "youtubeUrl": null,
-      "sortOrder": 12
+      "id": 55,
+      "title": "Beru — observações atualizadas",
+      "occurredAt": "2026-12-20"
      },
      {
-      "id": 13,
-      "slug": "cha-hae-in",
-      "character": "Cha Hae-In",
-      "songTitle": "Lâmina de Luz",
-      "work": "Solo Leveling",
-      "fullTitle": "Rap do Cha Hae-In | Marckv Beats - LÂMINA DE LUZ (Solo Leveling)",
-      "status": "adiado",
-      "releaseDate": null,
-      "releaseTime": null,
-      "powerColor": "#f5c542",
-      "youtubeUrl": null,
-      "sortOrder": 13
+      "id": 54,
+      "title": "Billy — observações atualizadas",
+      "occurredAt": "2026-12-20"
      },
      {
-      "id": 14,
-      "slug": "billy-1797519363701",
-      "character": "Billy",
-      "songTitle": "Magia Azul do Herdeiro",
-      "work": "VisionQuest",
-      "fullTitle": "Rap do Billy | Marckv Beats - MAGIA AZUL DO HERDEIRO (VisionQuest)",
-      "status": "em_producao",
-      "releaseDate": "2026-12-29",
-      "releaseTime": "19:00",
-      "powerColor": "azul",
-      "youtubeUrl": null,
-      "sortOrder": 140
+      "id": 53,
+      "title": "Satoru Gojo — música atualizada",
+      "occurredAt": "2026-12-20"
      },
      {
-      "id": 15,
-      "slug": "godzilla-1797519363789",
-      "character": "Godzilla",
-      "songTitle": "Sopro Azul do Rei Colossal",
-      "work": "Godzilla e Kong: Supernova",
-      "fullTitle": "Rap do Godzilla | Marckv Beats - SOPRO AZUL DO REI COLOSSAL (Godzilla e Kong: Supernova)",
-      "status": "adiado",
-      "releaseDate": null,
-      "releaseTime": null,
-      "powerColor": "azul",
-      "youtubeUrl": null,
-      "sortOrder": 150
+      "id": 52,
+      "title": "Batman — música atualizada",
+      "occurredAt": "2026-12-20"
      },
      {
-      "id": 16,
-      "slug": "satoru-gojo-1797519363876",
-      "character": "Satoru Gojo",
-      "songTitle": "Olhos do Infinito",
-      "work": "Jujutsu Kaisen",
-      "fullTitle": "Rap do Satoru Gojo | Marckv Beats - OLHOS DO INFINITO (Jujutsu Kaisen)",
-      "status": "em_producao",
-      "releaseDate": "2027-01-17",
-      "releaseTime": "11:00",
-      "powerColor": "roxo",
-      "youtubeUrl": null,
-      "sortOrder": 160
+      "id": 51,
+      "title": "Godzilla — música atualizada",
+      "occurredAt": "2026-12-20"
+     },
+     {
+      "id": 50,
+      "title": "Jiraiya — observações atualizadas",
+      "occurredAt": "2026-12-20"
+     },
+     {
+      "id": 49,
+      "title": "Portgas D. Ace — observações atualizadas",
+      "occurredAt": "2026-12-20"
+     },
+     {
+      "id": 48,
+      "title": "Brook — observações atualizadas",
+      "occurredAt": "2026-12-20"
+     },
+     {
+      "id": 47,
+      "title": "Miles Morales — observações atualizadas",
+      "occurredAt": "2026-12-20"
+     },
+     {
+      "id": 46,
+      "title": "Shadow — observações atualizadas",
+      "occurredAt": "2026-12-20"
+     },
+     {
+      "id": 45,
+      "title": "Doutor Destino — status atualizado pra publicado",
+      "occurredAt": "2026-12-20"
+     },
+     {
+      "id": 44,
+      "title": "Shadow — música atualizada",
+      "occurredAt": "2026-12-19"
+     },
+     {
+      "id": 43,
+      "title": "Miles Morales — status atualizado pra em produção",
+      "occurredAt": "2026-12-18"
+     },
+     {
+      "id": 42,
+      "title": "Shadow — status atualizado pra agendado",
+      "occurredAt": "2026-12-18"
+     },
+     {
+      "id": 41,
+      "title": "Miles Morales — status atualizado pra em produção",
+      "occurredAt": "2026-12-18"
+     },
+     {
+      "id": 40,
+      "title": "Doutor Destino — status atualizado pra agendado",
+      "occurredAt": "2026-12-18"
+     },
+     {
+      "id": 39,
+      "title": "Shadow — status atualizado pra agendado",
+      "occurredAt": "2026-12-18"
+     },
+     {
+      "id": 38,
+      "title": "Jiraiya — status atualizado pra em produção",
+      "occurredAt": "2026-12-18"
+     },
+     {
+      "id": 37,
+      "title": "Brook — status atualizado pra em produção",
+      "occurredAt": "2026-12-18"
+     },
+     {
+      "id": 36,
+      "title": "Portgas D. Ace — status atualizado pra em produção",
+      "occurredAt": "2026-12-18"
+     },
+     {
+      "id": 35,
+      "title": "Shadow — status atualizado pra agendado",
+      "occurredAt": "2026-12-18"
+     },
+     {
+      "id": 34,
+      "title": "Shadow — status atualizado pra agendado",
+      "occurredAt": "2026-12-18"
+     },
+     {
+      "id": 33,
+      "title": "Shadow — status atualizado pra agendado",
+      "occurredAt": "2026-12-18"
+     },
+     {
+      "id": 32,
+      "title": "Miles Morales — status atualizado pra em produção",
+      "occurredAt": "2026-12-18"
+     },
+     {
+      "id": 31,
+      "title": "Shadow — status atualizado pra agendado",
+      "occurredAt": "2026-12-18"
+     },
+     {
+      "id": 30,
+      "title": "Shorts único do refrão — I Am Atomic (v2) — novo vídeo cadastrado",
+      "occurredAt": "2026-12-18"
+     },
+     {
+      "id": 29,
+      "title": "Shorts 3 do Shadow — vídeo removido",
+      "occurredAt": "2026-12-18"
+     },
+     {
+      "id": 28,
+      "title": "Shorts 1 do Shadow — vídeo removido",
+      "occurredAt": "2026-12-18"
+     },
+     {
+      "id": 27,
+      "title": "Shadow — status atualizado pra agendado",
+      "occurredAt": "2026-12-18"
+     },
+     {
+      "id": 26,
+      "title": "Shorts 2 do Shadow — vídeo removido",
+      "occurredAt": "2026-12-18"
+     },
+     {
+      "id": 25,
+      "title": "Shadow — status atualizado pra em produção",
+      "occurredAt": "2026-12-18"
+     },
+     {
+      "id": 24,
+      "title": "Jiraiya — status atualizado pra em produção",
+      "occurredAt": "2026-12-17"
+     },
+     {
+      "id": 23,
+      "title": "Billy — status atualizado pra em produção",
+      "occurredAt": "2026-12-17"
+     },
+     {
+      "id": 22,
+      "title": "Batman — nova música cadastrada",
+      "occurredAt": "2026-12-17"
+     },
+     {
+      "id": 21,
+      "title": "Satoru Gojo — nova música cadastrada",
+      "occurredAt": "2026-12-17"
+     },
+     {
+      "id": 20,
+      "title": "Godzilla — nova música cadastrada",
+      "occurredAt": "2026-12-17"
+     },
+     {
+      "id": 19,
+      "title": "Billy — nova música cadastrada",
+      "occurredAt": "2026-12-17"
+     },
+     {
+      "id": 18,
+      "title": "AMVs de Jiraiya, Ace e Brook produzidos — aguardando novo áudio",
+      "occurredAt": "2026-12-17"
      },
      {
       "id": 17,
-      "slug": "batman-1797519363972",
-      "character": "Batman",
-      "songTitle": "Cavaleiro Sem Medo de Deuses",
-      "work": "Injustice 3",
-      "fullTitle": "Rap do Batman | Marckv Beats - CAVALEIRO SEM MEDO DE DEUSES (Injustice 3)",
-      "status": "adiado",
-      "releaseDate": null,
-      "releaseTime": null,
-      "powerColor": "preto",
-      "youtubeUrl": null,
-      "sortOrder": 170
+      "title": "Reels e Shorts — auditoria completa",
+      "occurredAt": "2026-12-17"
+     },
+     {
+      "id": 16,
+      "title": "Cha Hae-In — novo AMV cadastrado",
+      "occurredAt": "2026-12-17"
+     },
+     {
+      "id": 15,
+      "title": "Sung Jinwoo — novo AMV cadastrado",
+      "occurredAt": "2026-12-17"
+     },
+     {
+      "id": 14,
+      "title": "Igris — novo AMV cadastrado",
+      "occurredAt": "2026-12-17"
+     },
+     {
+      "id": 13,
+      "title": "Beru — novo AMV cadastrado",
+      "occurredAt": "2026-12-17"
+     },
+     {
+      "id": 12,
+      "title": "“O Que Restou de Nós” (Joel e Ellie) CANCELADO definitivamente",
+      "occurredAt": "2026-12-17"
+     },
+     {
+      "id": 11,
+      "title": "Brook — novo AMV cadastrado",
+      "occurredAt": "2026-12-16"
+     },
+     {
+      "id": 10,
+      "title": "Ace (Portgas D. Ace) — novo AMV cadastrado",
+      "occurredAt": "2026-12-16"
+     },
+     {
+      "id": 9,
+      "title": "Jiraiya — novo AMV cadastrado",
+      "occurredAt": "2026-12-16"
+     },
+     {
+      "id": 8,
+      "title": "Shadow — AMV aprovado com a fala original",
+      "occurredAt": "2026-12-16"
+     },
+     {
+      "id": 7,
+      "title": "“O Que Restou de Nós” (Joel e Ellie) ADIADO sem data",
+      "occurredAt": "2026-12-16"
+     },
+     {
+      "id": 6,
+      "title": "Novo dia no canal: quinta 19h série/jogos",
+      "occurredAt": "2026-12-16"
+     },
+     {
+      "id": 5,
+      "title": "Joel e Ellie — letra final, violão sem piano",
+      "occurredAt": "2026-12-16"
+     },
+     {
+      "id": 4,
+      "title": "Identidade nova: marca MB tech sem seta",
+      "occurredAt": "2026-12-16"
+     },
+     {
+      "id": 3,
+      "title": "Shadow — AMV refeito com a textura antiga",
+      "occurredAt": "2026-12-15"
+     },
+     {
+      "id": 2,
+      "title": "Doutor Destino — AMV v3 aprovado",
+      "occurredAt": "2026-12-15"
+     },
+     {
+      "id": 1,
+      "title": "Ordem de lançamento invertida: Doom × Miles",
+      "occurredAt": "2026-12-15"
      }
     ]
    }
@@ -2714,7 +4061,7 @@
       "work": "Naruto",
       "category": "anime",
       "status": "fila",
-      "launchDate": "2027-01-20",
+      "launchDate": "2027-02-07",
       "sortOrder": 1
      },
      {
@@ -2724,7 +4071,7 @@
       "work": "One Piece",
       "category": "anime",
       "status": "fila",
-      "launchDate": "2027-01-12",
+      "launchDate": "2027-01-31",
       "sortOrder": 2
      },
      {
@@ -2734,7 +4081,7 @@
       "work": "One Piece",
       "category": "anime",
       "status": "fila",
-      "launchDate": "2027-01-05",
+      "launchDate": "2027-01-12",
       "sortOrder": 3
      },
      {
@@ -2814,7 +4161,7 @@
       "work": "Jujutsu Kaisen",
       "category": "anime",
       "status": "fila",
-      "launchDate": "2027-01-17",
+      "launchDate": "2027-04-04",
       "sortOrder": 11
      },
      {
@@ -2846,6 +4193,126 @@
       "status": "fila",
       "launchDate": null,
       "sortOrder": 14
+     },
+     {
+      "id": 15,
+      "character": "Sabo",
+      "songTitle": "Imperador das Chamas",
+      "work": "One Piece",
+      "category": "anime",
+      "status": "fila",
+      "launchDate": "2027-01-24",
+      "sortOrder": 15
+     },
+     {
+      "id": 16,
+      "character": "Monkey D. Luffy",
+      "songTitle": "A definir (letra pendente)",
+      "work": "One Piece",
+      "category": "anime",
+      "status": "fila",
+      "launchDate": "2027-01-05",
+      "sortOrder": 16
+     },
+     {
+      "id": 17,
+      "character": "Orochimaru",
+      "songTitle": "A definir (letra pendente)",
+      "work": "Naruto Shippuden",
+      "category": "anime",
+      "status": "fila",
+      "launchDate": "2027-02-21",
+      "sortOrder": 17
+     },
+     {
+      "id": 18,
+      "character": "Sasuke Uchiha",
+      "songTitle": "A definir (letra pendente)",
+      "work": "Naruto Shippuden",
+      "category": "anime",
+      "status": "fila",
+      "launchDate": "2027-02-28",
+      "sortOrder": 18
+     },
+     {
+      "id": 19,
+      "character": "Naruto Uzumaki (Modo Bárion)",
+      "songTitle": "A definir (letra pendente)",
+      "work": "Boruto",
+      "category": "anime",
+      "status": "fila",
+      "launchDate": "2027-03-28",
+      "sortOrder": 19
+     },
+     {
+      "id": 20,
+      "character": "Sakura Haruno",
+      "songTitle": "A definir (letra pendente)",
+      "work": "Naruto Shippuden",
+      "category": "anime",
+      "status": "fila",
+      "launchDate": "2027-03-14",
+      "sortOrder": 20
+     },
+     {
+      "id": 21,
+      "character": "Naruto e Kurama",
+      "songTitle": "A definir (letra pendente)",
+      "work": "Naruto Shippuden",
+      "category": "anime",
+      "status": "fila",
+      "launchDate": "2027-03-21",
+      "sortOrder": 21
+     },
+     {
+      "id": 22,
+      "character": "Naruto Uzumaki",
+      "songTitle": "A definir (letra pendente)",
+      "work": "Naruto Shippuden",
+      "category": "anime",
+      "status": "fila",
+      "launchDate": "2027-02-14",
+      "sortOrder": 22
+     },
+     {
+      "id": 23,
+      "character": "Tsunade",
+      "songTitle": "A definir (letra pendente)",
+      "work": "Naruto Shippuden",
+      "category": "anime",
+      "status": "fila",
+      "launchDate": "2027-03-07",
+      "sortOrder": 23
+     },
+     {
+      "id": 24,
+      "character": "Yuji Itadori",
+      "songTitle": "Coração que Não Quebra",
+      "work": "Jujutsu Kaisen",
+      "category": "anime",
+      "status": "fila",
+      "launchDate": "2027-04-18",
+      "sortOrder": 24
+     },
+     {
+      "id": 25,
+      "character": "Ryomen Sukuna",
+      "songTitle": "Rei das Maldições",
+      "work": "Jujutsu Kaisen",
+      "category": "anime",
+      "status": "fila",
+      "launchDate": "2027-04-11",
+      "sortOrder": 25
+     },
+     {
+      "id": 26,
+      "character": "Megumi Fushiguro",
+      "songTitle": "A definir (letra pendente)",
+      "work": "Jujutsu Kaisen",
+      "category": "anime",
+      "status": "fila",
+      "launchDate": "2027-04-25",
+      "sortOrder": 26
      }
     ]
    }
@@ -2899,12 +4366,12 @@
       "character": "Shadow",
       "title": "I Am Atomic",
       "work": "The Eminence in Shadow",
-      "status": "agendada",
+      "status": "lancada",
       "score": 9.8,
       "releaseDate": "2026-12-22",
       "version": "v3",
       "powerColor": "#a855f7",
-      "updatedAt": "2026-12-21T13:49:03.716Z"
+      "updatedAt": "2026-12-22T15:37:41.084Z"
      },
      {
       "id": 18,
@@ -2933,6 +4400,19 @@
       "updatedAt": "2026-12-18T13:01:55.930Z"
      },
      {
+      "id": 19,
+      "category": "anime",
+      "character": "Monkey D. Luffy",
+      "title": "A definir (letra pendente)",
+      "work": "One Piece",
+      "status": "letra_pendente",
+      "score": null,
+      "releaseDate": "2027-01-05",
+      "version": null,
+      "powerColor": "",
+      "updatedAt": "2026-12-22T18:36:25.268Z"
+     },
+     {
       "id": 2,
       "category": "anime",
       "character": "Portgas D. Ace",
@@ -2940,10 +4420,23 @@
       "work": "One Piece",
       "status": "aguardando_audio",
       "score": 10,
-      "releaseDate": "2027-01-05",
+      "releaseDate": "2027-01-12",
       "version": null,
       "powerColor": "#f97316",
-      "updatedAt": "2026-12-18T13:01:55.924Z"
+      "updatedAt": "2026-12-22T18:44:10.690Z"
+     },
+     {
+      "id": 20,
+      "category": "anime",
+      "character": "Sabo",
+      "title": "Imperador das Chamas",
+      "work": "One Piece",
+      "status": "aguardando_audio",
+      "score": 10,
+      "releaseDate": "2027-01-24",
+      "version": "v1",
+      "powerColor": "#ff6a1a",
+      "updatedAt": "2026-12-22T18:36:25.307Z"
      },
      {
       "id": 3,
@@ -2953,23 +4446,10 @@
       "work": "One Piece",
       "status": "aguardando_audio",
       "score": 10,
-      "releaseDate": "2027-01-12",
+      "releaseDate": "2027-01-31",
       "version": null,
       "powerColor": "#2dd4bf",
-      "updatedAt": "2026-12-18T13:01:55.926Z"
-     },
-     {
-      "id": 4,
-      "category": "anime",
-      "character": "Satoru Gojo",
-      "title": "Olhos do Infinito",
-      "work": "Jujutsu Kaisen",
-      "status": "em_producao",
-      "score": 10,
-      "releaseDate": "2027-01-17",
-      "version": null,
-      "powerColor": "#8b5cf6",
-      "updatedAt": "2026-12-18T13:01:55.930Z"
+      "updatedAt": "2026-12-22T18:44:10.660Z"
      },
      {
       "id": 1,
@@ -2979,10 +4459,153 @@
       "work": "Naruto",
       "status": "aguardando_audio",
       "score": 10,
-      "releaseDate": "2027-01-20",
+      "releaseDate": "2027-02-07",
       "version": "v2",
       "powerColor": "#c93b2e",
-      "updatedAt": "2026-12-20T04:32:50.270Z"
+      "updatedAt": "2026-12-22T18:44:24.831Z"
+     },
+     {
+      "id": 27,
+      "category": "anime",
+      "character": "Naruto Uzumaki",
+      "title": "A definir (letra pendente)",
+      "work": "Naruto Shippuden",
+      "status": "letra_pendente",
+      "score": null,
+      "releaseDate": "2027-02-14",
+      "version": null,
+      "powerColor": "#f97316",
+      "updatedAt": "2026-12-22T18:41:48.578Z"
+     },
+     {
+      "id": 26,
+      "category": "anime",
+      "character": "Orochimaru",
+      "title": "A definir (letra pendente)",
+      "work": "Naruto Shippuden",
+      "status": "letra_pendente",
+      "score": null,
+      "releaseDate": "2027-02-21",
+      "version": null,
+      "powerColor": "#6d28d9",
+      "updatedAt": "2026-12-22T18:41:48.550Z"
+     },
+     {
+      "id": 25,
+      "category": "anime",
+      "character": "Sasuke Uchiha",
+      "title": "A definir (letra pendente)",
+      "work": "Naruto Shippuden",
+      "status": "letra_pendente",
+      "score": null,
+      "releaseDate": "2027-02-28",
+      "version": null,
+      "powerColor": "#7c3aed",
+      "updatedAt": "2026-12-22T18:41:48.527Z"
+     },
+     {
+      "id": 24,
+      "category": "anime",
+      "character": "Tsunade",
+      "title": "A definir (letra pendente)",
+      "work": "Naruto Shippuden",
+      "status": "letra_pendente",
+      "score": null,
+      "releaseDate": "2027-03-07",
+      "version": null,
+      "powerColor": "#16a34a",
+      "updatedAt": "2026-12-22T18:41:48.507Z"
+     },
+     {
+      "id": 23,
+      "category": "anime",
+      "character": "Sakura Haruno",
+      "title": "A definir (letra pendente)",
+      "work": "Naruto Shippuden",
+      "status": "letra_pendente",
+      "score": null,
+      "releaseDate": "2027-03-14",
+      "version": null,
+      "powerColor": "#ec4899",
+      "updatedAt": "2026-12-22T18:41:48.489Z"
+     },
+     {
+      "id": 21,
+      "category": "anime",
+      "character": "Naruto e Kurama",
+      "title": "A definir (letra pendente)",
+      "work": "Naruto Shippuden",
+      "status": "letra_pendente",
+      "score": null,
+      "releaseDate": "2027-03-21",
+      "version": null,
+      "powerColor": "#ea580c",
+      "updatedAt": "2026-12-22T18:41:48.413Z"
+     },
+     {
+      "id": 22,
+      "category": "anime",
+      "character": "Naruto Uzumaki (Modo Bárion)",
+      "title": "A definir (letra pendente)",
+      "work": "Boruto",
+      "status": "letra_pendente",
+      "score": null,
+      "releaseDate": "2027-03-28",
+      "version": null,
+      "powerColor": "#dc2626",
+      "updatedAt": "2026-12-22T18:41:48.465Z"
+     },
+     {
+      "id": 4,
+      "category": "anime",
+      "character": "Satoru Gojo",
+      "title": "Olhos do Infinito",
+      "work": "Jujutsu Kaisen",
+      "status": "em_producao",
+      "score": 10,
+      "releaseDate": "2027-04-04",
+      "version": null,
+      "powerColor": "#8b5cf6",
+      "updatedAt": "2026-12-22T18:44:24.851Z"
+     },
+     {
+      "id": 28,
+      "category": "anime",
+      "character": "Ryomen Sukuna",
+      "title": "Rei das Maldições",
+      "work": "Jujutsu Kaisen",
+      "status": "aguardando_audio",
+      "score": 10,
+      "releaseDate": "2027-04-11",
+      "version": null,
+      "powerColor": "#dc2626",
+      "updatedAt": "2026-12-22T18:45:33.701Z"
+     },
+     {
+      "id": 29,
+      "category": "anime",
+      "character": "Yuji Itadori",
+      "title": "Coração que Não Quebra",
+      "work": "Jujutsu Kaisen",
+      "status": "aguardando_audio",
+      "score": 10,
+      "releaseDate": "2027-04-18",
+      "version": null,
+      "powerColor": "#dc2626",
+      "updatedAt": "2026-12-22T18:45:33.722Z"
+     },
+     {
+      "id": 30,
+      "category": "anime",
+      "character": "Megumi Fushiguro",
+      "title": "A definir (letra pendente)",
+      "work": "Jujutsu Kaisen",
+      "status": "letra_pendente",
+      "score": null,
+      "releaseDate": "2027-04-25",
+      "version": null,
+      "powerColor": "#1e40af",
+      "updatedAt": "2026-12-22T18:45:57.550Z"
      },
      {
       "id": 7,
@@ -3127,7 +4750,7 @@
       "releaseDate": "2026-12-19",
       "releaseLabel": "",
       "releaseTime": "11:00",
-      "sentAt": "",
+      "sentAt": "18/12/2026",
       "stores": "Spotify, Apple Music, YouTube Music, TIDAL, Deezer, Claro Música, SoundCloud",
       "sortOrder": 2
      },
@@ -3400,6 +5023,123 @@
       "categoria": "anime",
       "status": "ideia",
       "corPoder": "vermelho"
+     },
+     {
+      "id": 18,
+      "personagem": "Sabo",
+      "tituloSugerido": "Imperador das Chamas",
+      "obra": "One Piece",
+      "categoria": "anime",
+      "status": "em_producao",
+      "corPoder": "laranja-fogo"
+     },
+     {
+      "id": 19,
+      "personagem": "Brook",
+      "tituloSugerido": "A Canção do Fantasma",
+      "obra": "One Piece",
+      "categoria": "anime",
+      "status": "em_producao",
+      "corPoder": "azul"
+     },
+     {
+      "id": 20,
+      "personagem": "Jiraiya",
+      "tituloSugerido": "O Último Sorriso",
+      "obra": "Naruto",
+      "categoria": "anime",
+      "status": "em_producao",
+      "corPoder": "vermelho"
+     },
+     {
+      "id": 21,
+      "personagem": "Portgas D. Ace",
+      "tituloSugerido": "Fogo Eterno",
+      "obra": "One Piece",
+      "categoria": "anime",
+      "status": "em_producao",
+      "corPoder": "laranja"
+     },
+     {
+      "id": 22,
+      "personagem": "Monkey D. Luffy",
+      "tituloSugerido": "A definir (letra pendente)",
+      "obra": "One Piece",
+      "categoria": "anime",
+      "status": "em_producao",
+      "corPoder": "branco"
+     },
+     {
+      "id": 23,
+      "personagem": "Sasuke Uchiha",
+      "tituloSugerido": "A definir (letra pendente)",
+      "obra": "Naruto Shippuden",
+      "categoria": "anime",
+      "status": "em_producao",
+      "corPoder": "roxo"
+     },
+     {
+      "id": 24,
+      "personagem": "Naruto Uzumaki",
+      "tituloSugerido": "A definir (letra pendente)",
+      "obra": "Naruto Shippuden",
+      "categoria": "anime",
+      "status": "em_producao",
+      "corPoder": "laranja"
+     },
+     {
+      "id": 25,
+      "personagem": "Naruto Uzumaki (Modo Bárion)",
+      "tituloSugerido": "A definir (letra pendente)",
+      "obra": "Boruto",
+      "categoria": "anime",
+      "status": "em_producao",
+      "corPoder": "vermelho"
+     },
+     {
+      "id": 26,
+      "personagem": "Orochimaru",
+      "tituloSugerido": "A definir (letra pendente)",
+      "obra": "Naruto Shippuden",
+      "categoria": "anime",
+      "status": "em_producao",
+      "corPoder": "roxo"
+     },
+     {
+      "id": 27,
+      "personagem": "Naruto e Kurama",
+      "tituloSugerido": "A definir (letra pendente)",
+      "obra": "Naruto Shippuden",
+      "categoria": "anime",
+      "status": "em_producao",
+      "corPoder": "laranja"
+     },
+     {
+      "id": 28,
+      "personagem": "Sakura Haruno",
+      "tituloSugerido": "A definir (letra pendente)",
+      "obra": "Naruto Shippuden",
+      "categoria": "anime",
+      "status": "em_producao",
+      "corPoder": "rosa"
+     },
+     {
+      "id": 29,
+      "personagem": "Tsunade",
+      "tituloSugerido": "A definir (letra pendente)",
+      "obra": "Naruto Shippuden",
+      "categoria": "anime",
+      "status": "em_producao",
+      "corPoder": "verde"
+     },
+     {
+      "id": 30,
+      "personagem": "Megumi Fushiguro",
+      "tituloSugerido": "A definir (letra pendente)",
+      "obra": "Jujutsu Kaisen",
+      "categoria": "anime",
+      "status": "em_producao",
+      "corPoder": "azul"
      }
     ],
     "ranking": [
@@ -3759,24 +5499,6 @@
       },
       {
        "platform": "facebook",
-       "type": "post",
-       "title": "⚔️ Toda saga vira rap.",
-       "url": "https://facebook.com/61597807255248/posts/pfbid0jzq9M7qUXq5Atfcs55pTS5T1a3Hs8Sa2MFzDtRKdzjytaixSHAUZ4pof5VMjcj6Cl/",
-       "views": 23,
-       "likes": 0,
-       "comments": 0
-      },
-      {
-       "platform": "facebook",
-       "type": "post",
-       "title": "👑 AMANHÃ 11H — DOUTOR DESTINO | TRONO DE FERRO",
-       "url": "https://facebook.com/61597807255248/posts/pfbid02QZLyEnhAT34QPqWLDyPR9CHtuM2n43xk17Chs84Bw6sTJR9WZ2yy4FQFiPv6Pb2vl/",
-       "views": 16,
-       "likes": 0,
-       "comments": 0
-      },
-      {
-       "platform": "facebook",
        "type": "reel",
        "title": "👑 SAIU! DOUTOR DESTINO | TRONO DE FERRO 🔥",
        "url": "https://facebook.com/reel/3095243154145449/",
@@ -3785,7 +5507,7 @@
        "comments": 0
       }
      ],
-     "updatedAt": "2026-12-21T18:48:41.681Z"
+     "updatedAt": "2026-12-22T16:50:50.644Z"
     }
    }
   },
@@ -12406,6 +14128,457 @@
        "capturedAt": "2026-12-22T15:10:13.039Z",
        "source": "navegador ao vivo 12:00-12:09",
        "spaceSlug": "marckv-beats"
+      },
+      {
+       "id": 823,
+       "platform": "YouTube",
+       "metricKey": "visualizacoes",
+       "metricLabel": "Visualizações",
+       "value": 5181,
+       "account": "@marckvbeats",
+       "capturedAt": "2026-12-22T15:52:43.070Z",
+       "source": "Navegador ao vivo 12:28-12:52",
+       "spaceSlug": "marckv-beats"
+      },
+      {
+       "id": 824,
+       "platform": "Instagram",
+       "metricKey": "visualizacoes",
+       "metricLabel": "Visualizações",
+       "value": 3631,
+       "account": "@marckvbeats",
+       "capturedAt": "2026-12-22T15:52:43.070Z",
+       "source": "Conector Instagram (insights-media-list) 12:28",
+       "spaceSlug": "marckv-beats"
+      },
+      {
+       "id": 825,
+       "platform": "Instagram",
+       "metricKey": "curtidas",
+       "metricLabel": "Curtidas",
+       "value": 135,
+       "account": "@marckvbeats",
+       "capturedAt": "2026-12-22T15:52:43.070Z",
+       "source": "Conector Instagram (insights-media-list) 12:28",
+       "spaceSlug": "marckv-beats"
+      },
+      {
+       "id": 826,
+       "platform": "YouTube",
+       "metricKey": "visualizacoes",
+       "metricLabel": "Visualizações",
+       "value": 5183,
+       "account": "@marckvbeats",
+       "capturedAt": "2026-12-22T16:24:21.800Z",
+       "source": "Navegador ao vivo 22/12 12:58-13:23",
+       "spaceSlug": "marckv-beats"
+      },
+      {
+       "id": 827,
+       "platform": "Instagram",
+       "metricKey": "visualizacoes",
+       "metricLabel": "Visualizações",
+       "value": 3704,
+       "account": "@marckvbeats",
+       "capturedAt": "2026-12-22T16:24:21.800Z",
+       "source": "Conector Instagram 22/12 12:58",
+       "spaceSlug": "marckv-beats"
+      },
+      {
+       "id": 828,
+       "platform": "Instagram",
+       "metricKey": "curtidas",
+       "metricLabel": "Curtidas",
+       "value": 139,
+       "account": "@marckvbeats",
+       "capturedAt": "2026-12-22T16:24:21.800Z",
+       "source": "Conector Instagram 22/12 12:58",
+       "spaceSlug": "marckv-beats"
+      },
+      {
+       "id": 829,
+       "platform": "Instagram",
+       "metricKey": "visualizacoes",
+       "metricLabel": "Visualizações",
+       "value": 3759,
+       "account": "@marckvbeats",
+       "capturedAt": "2026-12-22T16:39:58.215Z",
+       "source": "conector Instagram insights-media-list 13:28",
+       "spaceSlug": "marckv-beats"
+      },
+      {
+       "id": 830,
+       "platform": "Instagram",
+       "metricKey": "curtidas",
+       "metricLabel": "Curtidas",
+       "value": 145,
+       "account": "@marckvbeats",
+       "capturedAt": "2026-12-22T16:39:58.215Z",
+       "source": "conector Instagram insights-media-list 13:28",
+       "spaceSlug": "marckv-beats"
+      },
+      {
+       "id": 831,
+       "platform": "Instagram",
+       "metricKey": "visualizacoes",
+       "metricLabel": "Visualizações",
+       "value": 3793,
+       "account": "@marckvbeats",
+       "capturedAt": "2026-12-22T17:17:55.607Z",
+       "source": "conector Instagram insights-media-list 14:17",
+       "spaceSlug": "marckv-beats"
+      },
+      {
+       "id": 832,
+       "platform": "Instagram",
+       "metricKey": "curtidas",
+       "metricLabel": "Curtidas",
+       "value": 146,
+       "account": "@marckvbeats",
+       "capturedAt": "2026-12-22T17:17:55.607Z",
+       "source": "conector Instagram insights-media-list 14:17",
+       "spaceSlug": "marckv-beats"
+      },
+      {
+       "id": 833,
+       "platform": "TikTok",
+       "metricKey": "visualizacoes",
+       "metricLabel": "Visualizações",
+       "value": 1371,
+       "account": "@marckvbeats",
+       "capturedAt": "2026-12-22T17:17:55.607Z",
+       "source": "navegador ao vivo grade TikTok 14:17",
+       "spaceSlug": "marckv-beats"
+      },
+      {
+       "id": 834,
+       "platform": "Instagram",
+       "metricKey": "visualizacoes",
+       "metricLabel": "Visualizações",
+       "value": 3849,
+       "account": "@marckvbeats",
+       "capturedAt": "2026-12-22T17:53:48.748Z",
+       "source": "instagram-cli insights-media-list 22/12 14:28",
+       "spaceSlug": "marckv-beats"
+      },
+      {
+       "id": 835,
+       "platform": "Instagram",
+       "metricKey": "curtidas",
+       "metricLabel": "Curtidas",
+       "value": 150,
+       "account": "@marckvbeats",
+       "capturedAt": "2026-12-22T17:53:48.748Z",
+       "source": "instagram-cli insights-media-list 22/12 14:28",
+       "spaceSlug": "marckv-beats"
+      },
+      {
+       "id": 836,
+       "platform": "Instagram",
+       "metricKey": "seguidores",
+       "metricLabel": "Seguidores",
+       "value": 11,
+       "account": "@marckvbeats",
+       "capturedAt": "2026-12-22T17:53:48.748Z",
+       "source": "instagram-cli profile 22/12 14:28",
+       "spaceSlug": "marckv-beats"
+      },
+      {
+       "id": 837,
+       "platform": "Instagram",
+       "metricKey": "visualizacoes",
+       "metricLabel": "Visualizações",
+       "value": 3887,
+       "account": "@marckvbeats",
+       "capturedAt": "2026-12-22T18:19:53.354Z",
+       "source": "instagram-cli insights-media-list 22/12 14:58",
+       "spaceSlug": "marckv-beats"
+      },
+      {
+       "id": 838,
+       "platform": "YouTube",
+       "metricKey": "inscritos",
+       "metricLabel": "Inscritos",
+       "value": 11,
+       "account": "@marckvbeats",
+       "capturedAt": "2026-12-22T19:08:54.091Z",
+       "source": "navegador ao vivo 22/12 16:08",
+       "spaceSlug": "marckv-beats"
+      },
+      {
+       "id": 839,
+       "platform": "YouTube",
+       "metricKey": "curtidas",
+       "metricLabel": "Curtidas",
+       "value": 71,
+       "account": "@marckvbeats",
+       "capturedAt": "2026-12-22T19:08:54.091Z",
+       "source": "navegador ao vivo 22/12 16:08",
+       "spaceSlug": "marckv-beats"
+      },
+      {
+       "id": 840,
+       "platform": "YouTube",
+       "metricKey": "visualizacoes",
+       "metricLabel": "Visualizações",
+       "value": 5185,
+       "account": "@marckvbeats",
+       "capturedAt": "2026-12-22T19:08:54.091Z",
+       "source": "navegador ao vivo 22/12 16:08",
+       "spaceSlug": "marckv-beats"
+      },
+      {
+       "id": 841,
+       "platform": "Instagram",
+       "metricKey": "seguidores",
+       "metricLabel": "Seguidores",
+       "value": 11,
+       "account": "@marckvbeats",
+       "capturedAt": "2026-12-22T19:08:54.091Z",
+       "source": "conector Instagram 22/12 15:28",
+       "spaceSlug": "marckv-beats"
+      },
+      {
+       "id": 842,
+       "platform": "Instagram",
+       "metricKey": "curtidas",
+       "metricLabel": "Curtidas",
+       "value": 151,
+       "account": "@marckvbeats",
+       "capturedAt": "2026-12-22T19:08:54.091Z",
+       "source": "conector Instagram 22/12 15:28",
+       "spaceSlug": "marckv-beats"
+      },
+      {
+       "id": 843,
+       "platform": "Instagram",
+       "metricKey": "visualizacoes",
+       "metricLabel": "Visualizações",
+       "value": 3907,
+       "account": "@marckvbeats",
+       "capturedAt": "2026-12-22T19:08:54.091Z",
+       "source": "conector Instagram 22/12 15:28",
+       "spaceSlug": "marckv-beats"
+      },
+      {
+       "id": 844,
+       "platform": "Instagram",
+       "metricKey": "curtidas",
+       "metricLabel": "Curtidas",
+       "value": 152,
+       "account": "@marckvbeats",
+       "capturedAt": "2026-12-22T19:36:05.359Z",
+       "source": "instagram-cli insights-media-list 2026-12-22 16:10",
+       "spaceSlug": "marckv-beats"
+      },
+      {
+       "id": 845,
+       "platform": "Instagram",
+       "metricKey": "visualizacoes",
+       "metricLabel": "Visualizações",
+       "value": 3925,
+       "account": "@marckvbeats",
+       "capturedAt": "2026-12-22T19:36:05.359Z",
+       "source": "instagram-cli insights-media-list 2026-12-22 16:10",
+       "spaceSlug": "marckv-beats"
+      },
+      {
+       "id": 846,
+       "platform": "TikTok",
+       "metricKey": "seguidores",
+       "metricLabel": "Seguidores",
+       "value": 6,
+       "account": "@marckvbeats",
+       "capturedAt": "2026-12-22T19:36:05.359Z",
+       "source": "navegador ao vivo 2026-12-22 16:34",
+       "spaceSlug": "marckv-beats"
+      },
+      {
+       "id": 847,
+       "platform": "TikTok",
+       "metricKey": "curtidas",
+       "metricLabel": "Curtidas",
+       "value": 86,
+       "account": "@marckvbeats",
+       "capturedAt": "2026-12-22T19:36:05.359Z",
+       "source": "navegador ao vivo 2026-12-22 16:34",
+       "spaceSlug": "marckv-beats"
+      },
+      {
+       "id": 848,
+       "platform": "TikTok",
+       "metricKey": "visualizacoes",
+       "metricLabel": "Visualizações",
+       "value": 1372,
+       "account": "@marckvbeats",
+       "capturedAt": "2026-12-22T19:36:05.359Z",
+       "source": "navegador ao vivo 2026-12-22 16:34",
+       "spaceSlug": "marckv-beats"
+      },
+      {
+       "id": 849,
+       "platform": "YouTube",
+       "metricKey": "visualizacoes",
+       "metricLabel": "Visualizações",
+       "value": 5188,
+       "account": "@marckvbeats",
+       "capturedAt": "2026-12-22T19:52:08.138Z",
+       "source": "navegador ao vivo 2026-12-22 16:37-16:50",
+       "spaceSlug": "marckv-beats"
+      },
+      {
+       "id": 850,
+       "platform": "Instagram",
+       "metricKey": "visualizacoes",
+       "metricLabel": "Visualizações",
+       "value": 3939,
+       "account": "@marckvbeats",
+       "capturedAt": "2026-12-22T19:52:08.138Z",
+       "source": "conector Instagram 2026-12-22 16:37",
+       "spaceSlug": "marckv-beats"
+      },
+      {
+       "id": 851,
+       "platform": "Instagram",
+       "metricKey": "seguidores",
+       "metricLabel": "Seguidores",
+       "value": 11,
+       "account": "@marckvbeats",
+       "capturedAt": "2026-12-22T20:21:04.688Z",
+       "source": "conector Instagram (profile) 22/12 16:58",
+       "spaceSlug": "marckv-beats"
+      },
+      {
+       "id": 852,
+       "platform": "Instagram",
+       "metricKey": "visualizacoes",
+       "metricLabel": "Visualizações",
+       "value": 3952,
+       "account": "@marckvbeats",
+       "capturedAt": "2026-12-22T20:21:04.688Z",
+       "source": "conector Instagram (insights-media-list) 22/12 16:58",
+       "spaceSlug": "marckv-beats"
+      },
+      {
+       "id": 853,
+       "platform": "Instagram",
+       "metricKey": "curtidas",
+       "metricLabel": "Curtidas",
+       "value": 152,
+       "account": "@marckvbeats",
+       "capturedAt": "2026-12-22T20:59:35.096Z",
+       "source": "conector Instagram 17:28",
+       "spaceSlug": "marckv-beats"
+      },
+      {
+       "id": 854,
+       "platform": "Instagram",
+       "metricKey": "visualizacoes",
+       "metricLabel": "Visualizações",
+       "value": 3975,
+       "account": "@marckvbeats",
+       "capturedAt": "2026-12-22T20:59:35.096Z",
+       "source": "conector Instagram 17:28",
+       "spaceSlug": "marckv-beats"
+      },
+      {
+       "id": 855,
+       "platform": "Instagram",
+       "metricKey": "visualizacoes",
+       "metricLabel": "Visualizações",
+       "value": 4003,
+       "account": "@marckvbeats",
+       "capturedAt": "2026-12-22T21:20:55.650Z",
+       "source": "conector Instagram 18:01",
+       "spaceSlug": "marckv-beats"
+      },
+      {
+       "id": 856,
+       "platform": "TikTok",
+       "metricKey": "seguidores",
+       "metricLabel": "Seguidores",
+       "value": 6,
+       "account": "@marckvbeats",
+       "capturedAt": "2026-12-22T21:20:55.650Z",
+       "source": "navegador ao vivo 18:02-18:19",
+       "spaceSlug": "marckv-beats"
+      },
+      {
+       "id": 857,
+       "platform": "TikTok",
+       "metricKey": "curtidas",
+       "metricLabel": "Curtidas",
+       "value": 86,
+       "account": "@marckvbeats",
+       "capturedAt": "2026-12-22T21:20:55.650Z",
+       "source": "navegador ao vivo 18:02-18:19",
+       "spaceSlug": "marckv-beats"
+      },
+      {
+       "id": 858,
+       "platform": "TikTok",
+       "metricKey": "visualizacoes",
+       "metricLabel": "Visualizações",
+       "value": 1373,
+       "account": "@marckvbeats",
+       "capturedAt": "2026-12-22T21:20:55.650Z",
+       "source": "navegador ao vivo 18:02-18:19",
+       "spaceSlug": "marckv-beats"
+      },
+      {
+       "id": 859,
+       "platform": "YouTube",
+       "metricKey": "inscritos",
+       "metricLabel": "Inscritos",
+       "value": 12,
+       "account": "@marckvbeats",
+       "capturedAt": "2026-12-22T21:41:38.836Z",
+       "source": "Navegador ao vivo 18:40 22/12",
+       "spaceSlug": "marckv-beats"
+      },
+      {
+       "id": 860,
+       "platform": "YouTube",
+       "metricKey": "curtidas",
+       "metricLabel": "Curtidas",
+       "value": 72,
+       "account": "@marckvbeats",
+       "capturedAt": "2026-12-22T21:41:38.836Z",
+       "source": "Navegador ao vivo 18:40 22/12",
+       "spaceSlug": "marckv-beats"
+      },
+      {
+       "id": 861,
+       "platform": "YouTube",
+       "metricKey": "visualizacoes",
+       "metricLabel": "Visualizações",
+       "value": 5191,
+       "account": "@marckvbeats",
+       "capturedAt": "2026-12-22T21:41:38.836Z",
+       "source": "Navegador ao vivo 18:40 22/12",
+       "spaceSlug": "marckv-beats"
+      },
+      {
+       "id": 862,
+       "platform": "Instagram",
+       "metricKey": "seguidores",
+       "metricLabel": "Seguidores",
+       "value": 11,
+       "account": "@marckvbeats",
+       "capturedAt": "2026-12-22T21:41:38.836Z",
+       "source": "Conector Instagram 18:28 22/12",
+       "spaceSlug": "marckv-beats"
+      },
+      {
+       "id": 863,
+       "platform": "Instagram",
+       "metricKey": "visualizacoes",
+       "metricLabel": "Visualizações",
+       "value": 4017,
+       "account": "@marckvbeats",
+       "capturedAt": "2026-12-22T21:41:38.836Z",
+       "source": "Conector Instagram 18:28 22/12",
+       "spaceSlug": "marckv-beats"
       }
      ]
     },
@@ -12416,8 +14589,8 @@
        "type": "Reel",
        "title": "SAIU! DOUTOR DESTINO | TRONO DE FERRO (MV completo)",
        "url": "https://www.instagram.com/reel/DhI9APEOTGC/",
-       "views": 3044,
-       "likes": 98,
+       "views": 3335,
+       "likes": 104,
        "comments": 0
       },
       {
@@ -12432,7 +14605,7 @@
       {
        "platform": "YouTube",
        "type": "Shorts",
-       "title": "Rap do Kirito | Espadachim Negro #Shorts",
+       "title": "Rap do Kirito | Espadachim Negro",
        "url": "https://www.youtube.com/shorts/Cgg7PAKlrWE",
        "views": 1225,
        "likes": 17,
@@ -12452,7 +14625,7 @@
        "type": "Shorts",
        "title": "SHADOW | I AM ATOMIC",
        "url": "https://www.youtube.com/shorts/d8KyRosQ0TY",
-       "views": 1000,
+       "views": 1063,
        "likes": 13,
        "comments": 2
       },
@@ -12468,7 +14641,7 @@
       {
        "platform": "TikTok",
        "type": "Vídeo",
-       "title": "MAKOTO MISUMI | DE REJEITADO A IMPERADOR",
+       "title": "Makoto | DE REJEITADO A IMPERADOR",
        "url": "https://www.tiktok.com/@marckvbeats/video/7718917851897253140",
        "views": 268,
        "likes": 16,
@@ -12477,7 +14650,7 @@
       {
        "platform": "Facebook",
        "type": "Reel",
-       "title": "AMANHÃ 11H - DOUTOR DESTINO | TRONO DE FERRO (reel teaser)",
+       "title": "AMANHA 11H - DOUTOR DESTINO | TRONO DE FERRO (teaser)",
        "url": "https://facebook.com/reel/1527694849259860/",
        "views": 242,
        "likes": 0,
@@ -12486,7 +14659,7 @@
       {
        "platform": "YouTube",
        "type": "Shorts",
-       "title": "Rap do Makoto | De Rejeitado a Imperador #Shorts",
+       "title": "Rap do Makoto | De Rejeitado a Imperador",
        "url": "https://www.youtube.com/shorts/LA31gQS3dNo",
        "views": 204,
        "likes": 3,
@@ -12504,9 +14677,9 @@
       {
        "platform": "TikTok",
        "type": "Vídeo",
-       "title": "SHADOW | I AM ATOMIC (refrão)",
+       "title": "SHADOW | I AM ATOMIC (refrao)",
        "url": "https://www.tiktok.com/@marckvbeats/video/7721789884335295796",
-       "views": 151,
+       "views": 155,
        "likes": 11,
        "comments": 1
       },
@@ -12531,9 +14704,9 @@
       {
        "platform": "Instagram",
        "type": "Reel",
-       "title": "SHADOW | I AM ATOMIC (refrão)",
+       "title": "SHADOW | I AM ATOMIC (refrao)",
        "url": "https://www.instagram.com/reel/DhN288wzZIc/",
-       "views": 129,
+       "views": 130,
        "likes": 4,
        "comments": 0
       },
@@ -12558,6 +14731,15 @@
       {
        "platform": "Instagram",
        "type": "Reel",
+       "title": "SHADOW | I AM ATOMIC (AMV completo)",
+       "url": "https://www.instagram.com/reel/DhQV6m0u6m3/",
+       "views": 119,
+       "likes": 12,
+       "comments": 0
+      },
+      {
+       "platform": "Instagram",
+       "type": "Reel",
        "title": "AMANHÃ 19H KIRITO | ESPADACHIM NEGRO (teaser)",
        "url": "https://www.instagram.com/reel/Dg8kjiJJBx6/",
        "views": 117,
@@ -12569,8 +14751,8 @@
        "type": "Vídeo",
        "title": "Rap do Makoto | ARQUEIRO SEM LIMITE",
        "url": "https://youtu.be/YoyC3GITzbc",
-       "views": 90,
-       "likes": 3,
+       "views": 95,
+       "likes": 4,
        "comments": 3
       },
       {
@@ -12611,26 +14793,8 @@
       },
       {
        "platform": "Facebook",
-       "type": "Post",
-       "title": "Post de chegada do Marckv Beats ao Facebook (foto)",
-       "url": "https://facebook.com/61597807255248/posts/pfbid02oidLZRjaCbPUReFZxjgW2EoEtWGGUwacwiMAFeNg6B4w4qYgZvQMC7N49QHWikL9l/",
-       "views": 23,
-       "likes": 0,
-       "comments": 0
-      },
-      {
-       "platform": "Facebook",
-       "type": "Post",
-       "title": "AMANHÃ 11H - DOUTOR DESTINO | TRONO DE FERRO (foto)",
-       "url": "https://facebook.com/61597807255248/posts/pfbid0Lt4GMG35RHQ2ijH1CWEV3DVHiQcJ3gNjJLAau6qS7f6jNZ8Rny258V8BboRnxGNYl/",
-       "views": 16,
-       "likes": 0,
-       "comments": 0
-      },
-      {
-       "platform": "Facebook",
        "type": "Reel",
-       "title": "SAIU! DOUTOR DESTINO | TRONO DE FERRO (MV completo - reel)",
+       "title": "SAIU! DOUTOR DESTINO | TRONO DE FERRO (MV completo)",
        "url": "https://facebook.com/reel/3095243154145449/",
        "views": 9,
        "likes": 0,
@@ -12641,12 +14805,12 @@
        "type": "Vídeo",
        "title": "Shadow | I AM ATOMIC",
        "url": "https://www.youtube.com/watch?v=bsbPkp193WY",
-       "views": 2,
-       "likes": 0,
+       "views": 7,
+       "likes": 1,
        "comments": 0
       }
      ],
-     "updatedAt": "2026-12-22T15:10:37.477Z"
+     "updatedAt": "2026-12-22T21:42:12.925Z"
     }
    }
   }
